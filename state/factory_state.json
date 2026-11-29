@@ -1,10 +1,15 @@
 {
  "cursor": {
-  "combo": 16,
-  "page": 9
+  "combo": 17,
+  "page": 1
  },
- "cycles": 92,
+ "cycles": 93,
  "done": {
+  "01studio-lab__pyClock": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988790
+  },
   "05bit__peewee-async": {
    "error": "baseline_failed",
    "sha": "5d0de0e64d64b103f1e8909c8a92f0dd54883c76",
@@ -282,6 +287,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792344062
+  },
+  "AboveColin__HA-Jev": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988779
   },
   "Accenture__VulFi": {
    "error": "prefilter_no_pkg_or_tests",
@@ -862,6 +872,12 @@
    "status": "rejected",
    "ts": 1793134923
   },
+  "CJNE__ha-sunspec": {
+   "error": "install_failed",
+   "sha": "86f32e08b060bb7b2ea553bdc694bcd8dc1e8c74",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "CLendering__SubspaceAD": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -949,6 +965,11 @@
    "status": "rejected",
    "ts": 1795902313
   },
+  "ChanMeng666__echook": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988797
+  },
   "ChaokunHong__MetaScreener": {
    "kill_rate": 0.446,
    "killed": 83,
@@ -1024,6 +1045,13 @@
    "status": "rejected",
    "ts": 1792694061
   },
+  "CodeGraphContext__GraphARC": {
+   "kill_rate": 0.771,
+   "killed": 27,
+   "sha": "e27b9e8b55afd137820938441099659ae24c1d29",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "CodeReclaimers__neat-python": {
    "kill_rate": 0.7,
    "killed": 461,
@@ -1036,6 +1064,11 @@
    "sha": "dd6f54309e914dc4ce385b10ccd111980979e031",
    "status": "rejected",
    "ts": 1792956025
+  },
+  "Coff0xc__Github-API-scan": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988794
   },
   "CoinCheung__BiSeNet": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1227,6 +1260,12 @@
    "status": "mined",
    "ts": 1793919254
   },
+  "DanielNoord__pydocstringformatter": {
+   "error": "baseline_failed",
+   "sha": "8db229f03110cc65cc305593d4117af2f557ebcb",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "Dao-AILab__quack": {
    "error": "heavy_deps_rejected",
    "sha": "77a750c0d9548d4a6e23c0f64062d61b3ea420ff",
@@ -1417,6 +1456,11 @@
    "status": "rejected",
    "ts": 1794827753
   },
+  "ERR0RPR0MPT__maimai-windows-touch-panel": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988782
+  },
   "EasternJournalist__utils3d": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -1504,6 +1548,11 @@
    "sha": "2fcf84929f23170e7a4c8174087a5adb583541e2",
    "status": "rejected",
    "ts": 1794917990
+  },
+  "EthanReedLabs__sulde": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988779
   },
   "EthanYoQ__Invoice-Downloader": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1731,6 +1780,11 @@
    "sha": "6242e1d1735b01adbd042672ee8806c30de3bd97",
    "status": "rejected",
    "ts": 1795257517
+  },
+  "G-1nOnly__AniSDF": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988779
   },
   "G-Research__ahocorasick_rs": {
    "kill_rate": null,
@@ -2052,6 +2106,11 @@
    "status": "rejected",
    "ts": 1795126234
   },
+  "Hao0321__claude-skill-code-cleanup": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988793
+  },
   "HarderThenHarder__RLLoggingBoard": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -2099,6 +2158,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792654663
+  },
+  "HertzFlow__hertzflow-skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988791
   },
   "HewlettPackard__llmesh": {
    "kill_rate": 0.138,
@@ -2358,6 +2422,13 @@
    "status": "rejected",
    "ts": 1795126246
   },
+  "IsshikiHugh__ExpOven": {
+   "kill_rate": 0.298,
+   "killed": 136,
+   "sha": "7f415f74e19efb86c8a9efa03155705963f7feb3",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "IsshikiHugh__HSMR": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -2548,6 +2619,11 @@
    "status": "rejected",
    "ts": 1794223268
   },
+  "KLL535__ComfyUI_Simple_Qwen3-VL-gguf": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988782
+  },
   "KOSASIH__pi-nexus-autonomous-banking-network": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -2717,6 +2793,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792862923
+  },
+  "LangConfig__langconfig": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988791
   },
   "Larryvrh__ComfyUI-MiniMax-H3-Turbo": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3074,6 +3155,13 @@
    "status": "rejected",
    "ts": 1795340921
   },
+  "Mattral__filing-qa": {
+   "kill_rate": 0.449,
+   "killed": 255,
+   "sha": "ab9e9ce9136fb2d8d071250adf84ee92e4760274",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "Mattwmaster58__playwright_stealth": {
    "error": "baseline_failed",
    "sha": "dbfdf8a295fc767427129305e8d602c5288292a4",
@@ -3146,6 +3234,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792302464
+  },
+  "Metaculus__forecasting-tools": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988784
   },
   "Metarget__metarget": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3230,6 +3323,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794871487
+  },
+  "MisiteQ__fnmonitor": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988781
   },
   "ModelTC__LightCompress": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3704,6 +3802,11 @@
    "sha": "8a9b366756bf14bec86367eaaa8545cd4be1da39",
    "status": "rejected",
    "ts": 1793831013
+  },
+  "Noperi-00__Panel-Sloper": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988801
   },
   "Nordeus__pushkin": {
    "error": "prefilter_no_pkg_or_tests",
@@ -4873,6 +4976,13 @@
    "status": "rejected",
    "ts": 1794439293
   },
+  "Samreay__ChainConsumer": {
+   "kill_rate": 0.178,
+   "killed": 205,
+   "sha": "d731b447ff838ecb09f9d744aa165ede0c83f593",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "SamuelSchmidgall__AgentLaboratory": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -5552,6 +5662,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795083816
+  },
+  "Torchbearer127__zhulong": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988785
   },
   "TransluceAI__observatory": {
    "error": "prefilter_no_pkg_or_tests",
@@ -6262,6 +6377,11 @@
    "status": "rejected",
    "ts": 1795257517
   },
+  "adafruit__Adafruit_CircuitPython_CircuitPlayground": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988797
+  },
   "adamchainz__django-browser-reload": {
    "kill_rate": 0.892,
    "killed": 58,
@@ -6667,6 +6787,12 @@
    "sha": "f801eadd1cb9b567390c01c62c64355778743964",
    "status": "mined",
    "ts": 1794398232
+  },
+  "alexzh3__codex-orchestrator": {
+   "error": "no_package_found",
+   "sha": "14aeca170895e37caaa427e243459fcf19969964",
+   "status": "rejected",
+   "ts": 1795995940
   },
   "alexzhang13__rlm-minimal": {
    "error": "prefilter_no_pkg_or_tests",
@@ -7147,6 +7273,18 @@
    "status": "rejected",
    "ts": 1792703141
   },
+  "archerthegoat__mars-research-assistant": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988782
+  },
+  "arcprize__ARC-AGI": {
+   "kill_rate": 0.445,
+   "killed": 194,
+   "sha": "f2e6fee26aba92243cf768a01c8e9f08b8579a31",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "arecarn__dploy": {
    "kill_rate": 0.727,
    "killed": 264,
@@ -7237,6 +7375,12 @@
    "sha": "9036cec64df1238e09fb45403845c820d7759837",
    "status": "rejected",
    "ts": 1792920465
+  },
+  "ashnair1__COCO-Assistant": {
+   "error": "install_failed",
+   "sha": "c370bf9bbb73eb19dd5f7047d9fb8f94c82299e8",
+   "status": "rejected",
+   "ts": 1795995940
   },
   "ashutoshsinghpr7__wikiskill": {
    "kill_rate": 0.429,
@@ -7339,6 +7483,12 @@
    "status": "rejected",
    "ts": 1795211393
   },
+  "asyncgui__asynckivy": {
+   "error": "baseline_failed",
+   "sha": "49235cbaed88fa7340951f8d70c8c3e5cff69d29",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "atlassian-api__atlassian-python-api": {
    "error": "no_result",
    "status": "failed",
@@ -7367,6 +7517,11 @@
    "sha": "838e1c39f9fd3338f6cfc1d7adeb9a2077ff6392",
    "status": "mined",
    "ts": 1792749939
+  },
+  "automateyournetwork__pyATS_MCP": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988796
   },
   "automatic-ripping-machine__automatic-ripping-machine": {
    "error": "install_failed",
@@ -8068,6 +8223,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795776847
+  },
+  "bsc7080gbc__genai_prompt_myshelf": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988786
   },
   "btseytlin__hr-breaker": {
    "kill_rate": 0.44,
@@ -10583,6 +10743,13 @@
    "status": "rejected",
    "ts": 1792528177
   },
+  "fabiocaccamo__python-codicefiscale": {
+   "kill_rate": 0.719,
+   "killed": 159,
+   "sha": "692cb7be0d3fece7b385911d3ff05acd6b433b10",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "fabric__fabric": {
    "error": "baseline_failed",
    "sha": "ded51893f02c33d2bc7c157624c44a039a952037",
@@ -10993,6 +11160,12 @@
    "status": "rejected",
    "ts": 1793957196
   },
+  "foges__pogs": {
+   "error": "install_failed",
+   "sha": "649ba26fc25e04ebb042e6d6a60c934c4d283508",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "fogleman__sdf": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -11177,6 +11350,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794343857
+  },
+  "funkaoshi__randomcharacter": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988799
   },
   "fusionbox__django-authtools": {
    "error": "baseline_failed",
@@ -13321,6 +13499,12 @@
    "status": "rejected",
    "ts": 1793667395
   },
+  "jonathan-s__djantic2": {
+   "error": "baseline_failed",
+   "sha": "7a0bb2250f709c3bfe796fefeff3f0bb6562fab2",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "jonathanavis96__jev-kit": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -14174,6 +14358,11 @@
    "status": "rejected",
    "ts": 1793912789
   },
+  "leolee99__PIGuard": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988794
+  },
   "leoluxxx__JamMa": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -14281,6 +14470,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795776852
+  },
+  "lingjzhu__zipa": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988779
   },
   "lingxi-agent__Lingxi": {
    "error": "prefilter_no_pkg_or_tests",
@@ -14586,6 +14780,12 @@
    "status": "rejected",
    "ts": 1795439112
   },
+  "lujiarui__Str2Str": {
+   "error": "baseline_failed",
+   "sha": "0b690e990e2a95c73766db9e053a0e0ae0b8b181",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "lukasschwab__arxiv.py": {
    "kill_rate": 0.615,
    "killed": 96,
@@ -14673,6 +14873,12 @@
    "status": "mined",
    "ts": 1795175810
   },
+  "maeek__ha-aux-cloud": {
+   "error": "no_package_found",
+   "sha": "0e1d2b06c44fc1de318031b335fa3b052c4014c9",
+   "status": "rejected",
+   "ts": 1795995940
+  },
   "magpie-align__magpie": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -14744,6 +14950,12 @@
    "sha": "a73d561aa58b12afc3aa4ee80143dca87656688d",
    "status": "rejected",
    "ts": 1794526943
+  },
+  "mapbox__make-surface": {
+   "error": "baseline_failed",
+   "sha": "a840e0c9530a9632e1c02637ba90299358698cd7",
+   "status": "rejected",
+   "ts": 1795995940
   },
   "mapicccy__ai-hedge-stock-futures": {
    "error": "prefilter_no_pkg_or_tests",
@@ -16151,6 +16363,12 @@
    "sha": "c600b9f0d8d9bb4a324fceb26cb1b33d612907fc",
    "status": "mined",
    "ts": 1795825277
+  },
+  "ninetails-io__gnucash-mcp": {
+   "error": "baseline_failed",
+   "sha": "494390e4fcde5734d084b399d1283e52ee36b8fc",
+   "status": "rejected",
+   "ts": 1795995940
   },
   "ningzimu__image-to-editable-ppt-skill": {
    "error": "prefilter_no_pkg_or_tests",
@@ -17793,6 +18011,13 @@
    "status": "rejected",
    "ts": 1793825408
   },
+  "pysnippet__fastapi-oauth2": {
+   "kill_rate": 0.688,
+   "killed": 88,
+   "sha": "421d6749685c6181ae8b3c9f95712c5a609c545d",
+   "status": "mined",
+   "ts": 1795995940
+  },
   "pystorm__streamparse": {
    "kill_rate": 0.215,
    "killed": 129,
@@ -18224,6 +18449,11 @@
    "status": "rejected",
    "ts": 1795733994
   },
+  "real-stanford__iPhUMI": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988791
+  },
   "real-stanford__universal_manipulation_interface": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18252,6 +18482,11 @@
    "sha": "d1892668e9090d6f54cb8602f71a5e44d282f1a9",
    "status": "mined",
    "ts": 1795697589
+  },
+  "recepyagmur__EnglishPractice": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988786
   },
   "redis__mcp-redis": {
    "kill_rate": 0.74,
@@ -18695,6 +18930,11 @@
    "sha": "0f628b9ccbea9ab69ca61bc1c896c2ef766a0f06",
    "status": "rejected",
    "ts": 1792292933
+  },
+  "sarrazola__openlivery": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988797
   },
   "savannahostrowski__gruyere": {
    "error": "prefilter_no_pkg_or_tests",
@@ -19669,6 +19909,11 @@
    "status": "manual",
    "ts": 1792037000
   },
+  "sqtian__PALLAS_TPU_KERNEL_MATMUL": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988801
+  },
   "squeeze-evolve__squeeze-evolve": {
    "kill_rate": 0.446,
    "killed": 266,
@@ -19882,6 +20127,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792085650
+  },
+  "sumeshi__evtx2es": {
+   "kill_rate": 0.646,
+   "killed": 106,
+   "sha": "bd4042fd840e0b4da027ccbe48f0611a2786cbd2",
+   "status": "mined",
+   "ts": 1795995940
   },
   "sunmh207__AI-Codereview-Gitlab": {
    "error": "prefilter_no_pkg_or_tests",
@@ -20575,6 +20827,11 @@
    "status": "mined",
    "ts": 1792197787
   },
+  "tomimick__restpie3": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988795
+  },
   "tomlin7__biscuit": {
    "error": "baseline_failed",
    "sha": "bb4f3306cc8f6ba6cde2eb59ba6fa7c57cadeab1",
@@ -20764,6 +21021,11 @@
    "status": "rejected",
    "ts": 1792826361
   },
+  "tud-amr__m3p2i-aip": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988786
+  },
   "tulip-control__tulip-control": {
    "error": "baseline_failed",
    "sha": "45a947e2225390fa098187a96c7a187f9145049f",
@@ -20844,6 +21106,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795169022
+  },
+  "uci-cbcl__esm-efficient": {
+   "error": "heavy_deps_rejected",
+   "sha": "91a93480332fbdbddf5d53767ea27a4d40e9f120",
+   "status": "rejected",
+   "ts": 1795995940
   },
   "uclaml__SPPO": {
    "error": "prefilter_no_pkg_or_tests",
@@ -21680,6 +21948,11 @@
    "status": "rejected",
    "ts": 1794389321
   },
+  "xy-gao__vggt-blender": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988795
+  },
   "xyTom__coding-tools-mcp": {
    "kill_rate": 0.461,
    "killed": 35,
@@ -21697,6 +21970,11 @@
    "sha": "6cacb3c1e7fca2679f3bf95451f6b480efd9a783",
    "status": "rejected",
    "ts": 1792749939
+  },
+  "xzq-xu__jvm-mcp-server": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988791
   },
   "yafuly__MAGE": {
    "error": "prefilter_no_pkg_or_tests",
@@ -21737,6 +22015,11 @@
    "sha": "e88aae5faa67732d8dbabcda81570e3729a47ae6",
    "status": "mined",
    "ts": 1795867166
+  },
+  "ycwu1997__D-Persona": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988798
   },
   "yehyakin__codex-prove": {
    "error": "prefilter_no_pkg_or_tests",
@@ -22282,6 +22565,11 @@
    "status": "rejected",
    "ts": 1794683470
   },
+  "zoharsf__Raspberry-Pi-E-Ink-Dashboard": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988782
+  },
   "zostera__django-bootstrap3": {
    "error": "baseline_failed",
    "sha": "4dc6f86b1f415d237b026ebfab897522fbacae32",
@@ -22338,104 +22626,289 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794562428
+  },
+  "zxz0119__lottery-ai-simulator": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1795988796
   }
  },
  "inflight": {},
  "queue": [
   {
-   "name": "lingjzhu__zipa",
-   "stars": 92,
-   "url": "https://github.com/lingjzhu/zipa"
+   "name": "SheafificationOfG__BoolosBrewery",
+   "stars": 90,
+   "url": "https://github.com/SheafificationOfG/BoolosBrewery"
   },
   {
-   "name": "AboveColin__HA-Jev",
-   "stars": 92,
-   "url": "https://github.com/AboveColin/HA-Jev"
+   "name": "limix__pandas-plink",
+   "stars": 90,
+   "url": "https://github.com/limix/pandas-plink"
   },
   {
-   "name": "G-1nOnly__AniSDF",
-   "stars": 91,
-   "url": "https://github.com/G-1nOnly/AniSDF"
+   "name": "Friends-Security__sharefiltrator",
+   "stars": 90,
+   "url": "https://github.com/Friends-Security/sharefiltrator"
   },
   {
-   "name": "EthanReedLabs__sulde",
-   "stars": 91,
-   "url": "https://github.com/EthanReedLabs/sulde"
+   "name": "pivoshenko__poetry-plugin-dotenv",
+   "stars": 90,
+   "url": "https://github.com/pivoshenko/poetry-plugin-dotenv"
   },
   {
-   "name": "fabiocaccamo__python-codicefiscale",
-   "stars": 91,
-   "url": "https://github.com/fabiocaccamo/python-codicefiscale"
+   "name": "mogrinz__maxs-menu",
+   "stars": 90,
+   "url": "https://github.com/mogrinz/maxs-menu"
   },
   {
-   "name": "DanielNoord__pydocstringformatter",
-   "stars": 91,
-   "url": "https://github.com/DanielNoord/pydocstringformatter"
+   "name": "pippinlovesyou__graphista",
+   "stars": 90,
+   "url": "https://github.com/pippinlovesyou/graphista"
   },
   {
-   "name": "MisiteQ__fnmonitor",
-   "stars": 91,
-   "url": "https://github.com/MisiteQ/fnmonitor"
+   "name": "stainlu__stainful",
+   "stars": 90,
+   "url": "https://github.com/stainlu/stainful"
   },
   {
-   "name": "ERR0RPR0MPT__maimai-windows-touch-panel",
-   "stars": 91,
-   "url": "https://github.com/ERR0RPR0MPT/maimai-windows-touch-panel"
+   "name": "inclusionAI__linghe",
+   "stars": 90,
+   "url": "https://github.com/inclusionAI/linghe"
   },
   {
-   "name": "KLL535__ComfyUI_Simple_Qwen3-VL-gguf",
-   "stars": 91,
-   "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf"
+   "name": "LucaSinUnaS__Milk-Filter",
+   "stars": 90,
+   "url": "https://github.com/LucaSinUnaS/Milk-Filter"
   },
   {
-   "name": "zoharsf__Raspberry-Pi-E-Ink-Dashboard",
-   "stars": 91,
-   "url": "https://github.com/zoharsf/Raspberry-Pi-E-Ink-Dashboard"
+   "name": "ReZeroE__AnilistPython",
+   "stars": 90,
+   "url": "https://github.com/ReZeroE/AnilistPython"
   },
   {
-   "name": "archerthegoat__mars-research-assistant",
-   "stars": 91,
-   "url": "https://github.com/archerthegoat/mars-research-assistant"
+   "name": "ConvertAPI__convertapi-library-python",
+   "stars": 90,
+   "url": "https://github.com/ConvertAPI/convertapi-library-python"
   },
   {
-   "name": "lujiarui__Str2Str",
-   "stars": 91,
-   "url": "https://github.com/lujiarui/Str2Str"
+   "name": "vemel__handsdown",
+   "stars": 90,
+   "url": "https://github.com/vemel/handsdown"
   },
   {
-   "name": "mapbox__make-surface",
-   "stars": 91,
-   "url": "https://github.com/mapbox/make-surface"
+   "name": "zhagqn__agentwork",
+   "stars": 90,
+   "url": "https://github.com/zhagqn/agentwork"
   },
   {
-   "name": "Metaculus__forecasting-tools",
-   "stars": 91,
-   "url": "https://github.com/Metaculus/forecasting-tools"
+   "name": "Gentux__imap-cli",
+   "stars": 90,
+   "url": "https://github.com/Gentux/imap-cli"
   },
   {
-   "name": "Torchbearer127__zhulong",
-   "stars": 91,
-   "url": "https://github.com/Torchbearer127/zhulong"
+   "name": "bitcraze__crazyflie-simulation",
+   "stars": 90,
+   "url": "https://github.com/bitcraze/crazyflie-simulation"
   },
   {
-   "name": "arcprize__ARC-AGI",
-   "stars": 91,
-   "url": "https://github.com/arcprize/ARC-AGI"
+   "name": "mrblomblo__blombooru",
+   "stars": 90,
+   "url": "https://github.com/mrblomblo/blombooru"
   },
   {
-   "name": "bsc7080gbc__genai_prompt_myshelf",
-   "stars": 91,
-   "url": "https://github.com/bsc7080gbc/genai_prompt_myshelf"
+   "name": "brake71__1c-ssl-skills",
+   "stars": 90,
+   "url": "https://github.com/brake71/1c-ssl-skills"
   },
   {
-   "name": "tud-amr__m3p2i-aip",
-   "stars": 91,
-   "url": "https://github.com/tud-amr/m3p2i-aip"
+   "name": "NeuroSaki987__tvm-recover",
+   "stars": 90,
+   "url": "https://github.com/NeuroSaki987/tvm-recover"
   },
   {
-   "name": "recepyagmur__EnglishPractice",
-   "stars": 91,
-   "url": "https://github.com/recepyagmur/EnglishPractice"
+   "name": "rubenwiersma__hsn",
+   "stars": 90,
+   "url": "https://github.com/rubenwiersma/hsn"
+  },
+  {
+   "name": "dlubal-software__RFEM_Python_Client",
+   "stars": 90,
+   "url": "https://github.com/dlubal-software/RFEM_Python_Client"
+  },
+  {
+   "name": "RollingGo-AI__RollingGo-Hotel-MCP-Global",
+   "stars": 90,
+   "url": "https://github.com/RollingGo-AI/RollingGo-Hotel-MCP-Global"
+  },
+  {
+   "name": "mjmikulski__horology",
+   "stars": 90,
+   "url": "https://github.com/mjmikulski/horology"
+  },
+  {
+   "name": "bouzidanas__streamlit-float",
+   "stars": 90,
+   "url": "https://github.com/bouzidanas/streamlit-float"
+  },
+  {
+   "name": "populationgenomics__talos",
+   "stars": 90,
+   "url": "https://github.com/populationgenomics/talos"
+  },
+  {
+   "name": "alex-jung__ha-departures",
+   "stars": 90,
+   "url": "https://github.com/alex-jung/ha-departures"
+  },
+  {
+   "name": "wei63w__pm-manager",
+   "stars": 90,
+   "url": "https://github.com/wei63w/pm-manager"
+  },
+  {
+   "name": "hrlblab__CircleNet",
+   "stars": 90,
+   "url": "https://github.com/hrlblab/CircleNet"
+  },
+  {
+   "name": "Yenn503__villager-hexstrike-AI",
+   "stars": 90,
+   "url": "https://github.com/Yenn503/villager-hexstrike-AI"
+  },
+  {
+   "name": "HKUST-KnowComp__DeepRefine-Skill",
+   "stars": 90,
+   "url": "https://github.com/HKUST-KnowComp/DeepRefine-Skill"
+  },
+  {
+   "name": "misbahsy__video-audio-mcp",
+   "stars": 90,
+   "url": "https://github.com/misbahsy/video-audio-mcp"
+  },
+  {
+   "name": "fox-in-the-box-ai__fox-in-the-box",
+   "stars": 90,
+   "url": "https://github.com/fox-in-the-box-ai/fox-in-the-box"
+  },
+  {
+   "name": "fkxianzhou__ComfyUI-Jimeng-API",
+   "stars": 90,
+   "url": "https://github.com/fkxianzhou/ComfyUI-Jimeng-API"
+  },
+  {
+   "name": "ProjectSky__FrackinUniverse-sChinese-Project",
+   "stars": 90,
+   "url": "https://github.com/ProjectSky/FrackinUniverse-sChinese-Project"
+  },
+  {
+   "name": "An-Answer-tree__AVD2",
+   "stars": 90,
+   "url": "https://github.com/An-Answer-tree/AVD2"
+  },
+  {
+   "name": "DamascenoRafael__mqtt-simulator",
+   "stars": 90,
+   "url": "https://github.com/DamascenoRafael/mqtt-simulator"
+  },
+  {
+   "name": "mkaremm80__My-Skills-on-Claude",
+   "stars": 90,
+   "url": "https://github.com/mkaremm80/My-Skills-on-Claude"
+  },
+  {
+   "name": "bropines__chrome-lens-py",
+   "stars": 90,
+   "url": "https://github.com/bropines/chrome-lens-py"
+  },
+  {
+   "name": "mwalmer-umd__UPLiFT",
+   "stars": 90,
+   "url": "https://github.com/mwalmer-umd/UPLiFT"
+  },
+  {
+   "name": "XuandongZhao__weak-to-strong",
+   "stars": 90,
+   "url": "https://github.com/XuandongZhao/weak-to-strong"
+  },
+  {
+   "name": "Reality-JH__FailoverAI",
+   "stars": 90,
+   "url": "https://github.com/Reality-JH/FailoverAI"
+  },
+  {
+   "name": "yetanotherchris__openwebui-importer",
+   "stars": 90,
+   "url": "https://github.com/yetanotherchris/openwebui-importer"
+  },
+  {
+   "name": "J535D165__datahugger",
+   "stars": 90,
+   "url": "https://github.com/J535D165/datahugger"
+  },
+  {
+   "name": "gjjjjjjjjjy__RelEIO",
+   "stars": 90,
+   "url": "https://github.com/gjjjjjjjjjy/RelEIO"
+  },
+  {
+   "name": "gokayfem__gaussian-splat-to-blender-nodes",
+   "stars": 90,
+   "url": "https://github.com/gokayfem/gaussian-splat-to-blender-nodes"
+  },
+  {
+   "name": "rtulke__AirJack",
+   "stars": 90,
+   "url": "https://github.com/rtulke/AirJack"
+  },
+  {
+   "name": "bigai-nlco__LatentSeek",
+   "stars": 89,
+   "url": "https://github.com/bigai-nlco/LatentSeek"
+  },
+  {
+   "name": "ylwhxht__MSGNav",
+   "stars": 89,
+   "url": "https://github.com/ylwhxht/MSGNav"
+  },
+  {
+   "name": "guhou-hvi__elsevier-figure-style",
+   "stars": 89,
+   "url": "https://github.com/guhou-hvi/elsevier-figure-style"
+  },
+  {
+   "name": "yulunwu0108__NeuSurf",
+   "stars": 89,
+   "url": "https://github.com/yulunwu0108/NeuSurf"
+  },
+  {
+   "name": "vmware-skills__VMware-AIops",
+   "stars": 89,
+   "url": "https://github.com/vmware-skills/VMware-AIops"
+  },
+  {
+   "name": "lucidrains__product-key-memory",
+   "stars": 89,
+   "url": "https://github.com/lucidrains/product-key-memory"
+  },
+  {
+   "name": "nsarathy__Coffy",
+   "stars": 89,
+   "url": "https://github.com/nsarathy/Coffy"
+  },
+  {
+   "name": "zhenpeiyang__HM3D-ABO",
+   "stars": 89,
+   "url": "https://github.com/zhenpeiyang/HM3D-ABO"
+  },
+  {
+   "name": "brcrusoe72__agent-search",
+   "stars": 89,
+   "url": "https://github.com/brcrusoe72/agent-search"
+  },
+  {
+   "name": "songjiun10-collab__Senior-thinking-skills",
+   "stars": 89,
+   "url": "https://github.com/songjiun10-collab/Senior-thinking-skills"
   }
  ]
 }
