@@ -1,9 +1,9 @@
 {
  "cursor": {
   "combo": 18,
-  "page": 3
+  "page": 4
  },
- "cycles": 104,
+ "cycles": 105,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -561,6 +561,11 @@
    "status": "rejected",
    "ts": 1794389314
   },
+  "AmbitionEng__django-pglock": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700831
+  },
   "AmbitionEng__django-pgtrigger": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -698,6 +703,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792302479
+  },
+  "Aristotle-Metadata-Enterprises__django-garnett": {
+   "error": "baseline_failed",
+   "sha": "7b3a931c6eeeeef9cc2bba9903ce2a87a56d46b9",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "Arize-ai__openinference": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2372,6 +2383,11 @@
    "status": "rejected",
    "ts": 1794002648
   },
+  "HLT-ISTI__QuaPy": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700832
+  },
   "HPDL-Group__Merak": {
    "error": "heavy_deps_rejected",
    "sha": "159304361d509b03b00d94c927afee204e6fbb5b",
@@ -2765,6 +2781,16 @@
    "sha": "e6ae89dbab1aa642392d813caebcce197844edff",
    "status": "mined",
    "ts": 1794608646
+  },
+  "IntelPython__mkl-service": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700808
+  },
+  "IntelPython__mkl_fft": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700822
   },
   "Intelligent-Internet__ii-researcher": {
    "error": "install_failed",
@@ -3421,6 +3447,11 @@
    "status": "rejected",
    "ts": 1795211390
   },
+  "Lombiq__Tailwind-Agent-Skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700821
+  },
   "Lornatang__AlexNet-PyTorch": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -3638,6 +3669,13 @@
    "sha": "b86a236c87e888937e77c031fc1ec378514b4632",
    "status": "rejected",
    "ts": 1792350012
+  },
+  "MassimoCimmino__pygfunction": {
+   "kill_rate": 0.574,
+   "killed": 120,
+   "sha": "443d866b3ac2d24aeb7dd3ca1a262f1d39589244",
+   "status": "mined",
+   "ts": 1796708433
   },
   "MasterVito__SvS": {
    "error": "heavy_deps_rejected",
@@ -6626,6 +6664,11 @@
    "status": "rejected",
    "ts": 1794526943
   },
+  "UMxYTL-AI-Labs__MalayMMLU": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700827
+  },
   "UPB-SysSec__DPYProxy": {
    "kill_rate": 0.613,
    "killed": 340,
@@ -8122,6 +8165,12 @@
    "status": "rejected",
    "ts": 1792660593
   },
+  "andrewtavis__kwx": {
+   "error": "heavy_deps_rejected",
+   "sha": "4da43f59dd66c73e4f33420af28db69721461c5e",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "andzhelo__leds_wall": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8682,6 +8731,11 @@
    "sha": "82f4512ec432765297c36e6b3ef7dc3fe5a58be2",
    "status": "mined",
    "ts": 1795439112
+  },
+  "awesomebytes__rclcppyy": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700820
   },
   "aws-neuron__nki-library": {
    "error": "install_failed",
@@ -9707,6 +9761,12 @@
    "status": "rejected",
    "ts": 1792786487
   },
+  "catalystneuro__neuroconv": {
+   "error": "license_unknown_rejected",
+   "sha": "d021902eff71d631926470f89849c320d35179d4",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "catern__rsyscall": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -10309,6 +10369,11 @@
    "status": "rejected",
    "ts": 1795531162
   },
+  "colour-science__colour-datasets": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700796
+  },
   "comet-ml__opik-mcp": {
    "error": "baseline_failed",
    "sha": "50d750fca27dadb22580b5361c4cf15a5c9639bb",
@@ -10358,6 +10423,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793216190
+  },
+  "conda-forge__conda-forge-pinning-feedstock": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700824
   },
   "conda-incubator__unidep": {
    "kill_rate": 0.808,
@@ -10439,6 +10509,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794996776
+  },
+  "craigfrancis__audio-detect": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700828
   },
   "crazyykhllc-bit__CyberPPT": {
    "error": "prefilter_no_pkg_or_tests",
@@ -11612,6 +11687,12 @@
    "status": "mined",
    "ts": 1792308962
   },
+  "dss-extensions__DSS-Python": {
+   "error": "install_failed",
+   "sha": "85783cf811568dae931d06d3f434a34424599817",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "dtnewman__zev": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -11686,6 +11767,12 @@
    "sha": "1bb2ce06f9b1c9255d8ab19b46cb10c5cc42f215",
    "status": "rejected",
    "ts": 1794169483
+  },
+  "dymmond__asyncmq": {
+   "error": "baseline_failed",
+   "sha": "d8523e97cf13af690289bd44e3dc4801227ff59a",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "dymmond__edgy": {
    "error": "baseline_failed",
@@ -11880,6 +11967,12 @@
    "sha": "d42f9302807ef9ede5c62f971c746ae3356b0135",
    "status": "mined",
    "ts": 1792832990
+  },
+  "elcorto__pwtools": {
+   "error": "install_failed",
+   "sha": "57aa6961ac7bf4762b88a3be1bdd39ede34b392c",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "elementary-data__dbt-data-reliability": {
    "error": "prefilter_no_pkg_or_tests",
@@ -12478,6 +12571,11 @@
    "status": "mined",
    "ts": 1795133157
   },
+  "fat-forensics__fat-forensics": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700822
+  },
   "faucetsdn__faucet": {
    "error": "baseline_failed",
    "sha": "2dd5896ee2d3bc88fa190e98fe6e5943c4c5926f",
@@ -12554,6 +12652,12 @@
    "sha": "0691e76a8f2e19e76a2b4ae95e9ab513cc1e0d9e",
    "status": "rejected",
    "ts": 1793134923
+  },
+  "feincms__form-designer": {
+   "error": "baseline_failed",
+   "sha": "31029d3657678da212a347479dda157fd1903b28",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "feincms__html-sanitizer": {
    "error": "prefilter_no_pkg_or_tests",
@@ -13817,6 +13921,18 @@
    "status": "rejected",
    "ts": 1795340926
   },
+  "hanjinliu__tabulous": {
+   "error": "baseline_failed",
+   "sha": "634e50215794e1568c543c350cef3cf271cebb17",
+   "status": "rejected",
+   "ts": 1796708433
+  },
+  "hanjinliu__whitecanvas": {
+   "error": "baseline_failed",
+   "sha": "48f48ca7fb6243b02fa73b0e9181aee01e6fc0fc",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "hanjq17__W-Flow": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -14454,6 +14570,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795734003
+  },
+  "iluvcapra__py-ptsl": {
+   "kill_rate": 0.329,
+   "killed": 118,
+   "sha": "902a761d2b6fe31ee094c63240903bc047718ef8",
+   "status": "mined",
+   "ts": 1796708433
   },
   "im-anishraj__arnio": {
    "error": "install_failed",
@@ -15155,6 +15278,12 @@
    "status": "rejected",
    "ts": 1792445075
   },
+  "jimporter__bfg9000": {
+   "error": "install_failed",
+   "sha": "b2a982ce58aee706b216cd80b6dbe606b57f0889",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "jimporter__mike": {
    "kill_rate": 0.919,
    "killed": 57,
@@ -15529,6 +15658,11 @@
    "sha": "dd7bc1f04d10bf7b237c98f1c897a9a9192f959c",
    "status": "rejected",
    "ts": 1794049532
+  },
+  "jupyterhub__nativeauthenticator": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700813
   },
   "jupyterhub__oauthenticator": {
    "error": "prefilter_no_pkg_or_tests",
@@ -16780,6 +16914,11 @@
    "status": "rejected",
    "ts": 1795690626
   },
+  "lwa-project__bifrost": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700829
+  },
   "lxml__lxml": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -17324,6 +17463,12 @@
    "sha": "ee79a399d3a53676544e0d3f0e826ffa58d1fec9",
    "status": "rejected",
    "ts": 1793134923
+  },
+  "meta-pytorch__dist_moe": {
+   "error": "heavy_deps_rejected",
+   "sha": "aebc6d1170c1e41203c6a4339504acb2f0cbbf97",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "meta-pytorch__opacus": {
    "error": "prefilter_no_pkg_or_tests",
@@ -17958,6 +18103,13 @@
    "sha": "32f57a18ac1bf22e502598989488283b1727d4c5",
    "status": "mined",
    "ts": 1795299214
+  },
+  "monarch-initiative__koza": {
+   "kill_rate": 0.568,
+   "killed": 42,
+   "sha": "24399bf773fc847cee3da56bcba0b43d2ae7d0e6",
+   "status": "mined",
+   "ts": 1796708433
   },
   "mongodb-labs__flask-pymongo": {
    "error": "baseline_failed",
@@ -18680,6 +18832,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793176560
+  },
+  "numpy__numtype": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700810
   },
   "nunchux-ai__deepcompressor": {
    "error": "prefilter_no_pkg_or_tests",
@@ -20211,6 +20368,13 @@
    "status": "rejected",
    "ts": 1795655239
   },
+  "pyiron__executorlib": {
+   "kill_rate": 0.227,
+   "killed": 17,
+   "sha": "f18a49c73c3b16e2913ab2b617e939749c7e33f4",
+   "status": "mined",
+   "ts": 1796708433
+  },
   "pykaldi__pykaldi": {
    "error": "heavy_deps_rejected",
    "sha": "44a8dd20a1bce8c8f965f2a1122a58b07930eeb1",
@@ -20241,6 +20405,12 @@
    "sha": "6e6f2713b5f6dc5dec51e939993b9c163189f3cf",
    "status": "rejected",
    "ts": 1796223604
+  },
+  "pymmcore-plus__napari-micromanager": {
+   "error": "baseline_failed",
+   "sha": "6a927178d927a12220a62dcc9ac4c4b741b352b4",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "pympler__pympler": {
    "kill_rate": 0.396,
@@ -21145,6 +21315,11 @@
    "status": "rejected",
    "ts": 1794128508
   },
+  "ros-visualization__rqt": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700828
+  },
   "ros2__launch_ros": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -21276,6 +21451,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795211409
+  },
+  "sacalon__sacalon": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700817
   },
   "safe-graph__GNN-FakeNews": {
    "error": "prefilter_no_pkg_or_tests",
@@ -22143,6 +22323,12 @@
    "status": "rejected",
    "ts": 1796552723
   },
+  "skylerknecht__messenger": {
+   "error": "baseline_failed",
+   "sha": "3bd799f2610b5c50f13a2e717c2fc61fd3d4529e",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "skywalker023__sodaverse": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -22462,6 +22648,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795733996
+  },
+  "spurin__xmldataset": {
+   "error": "baseline_failed",
+   "sha": "d486ec7b1d41dad8038fc5f044b647f44558e79a",
+   "status": "rejected",
+   "ts": 1796708433
   },
   "spyder-ide__qtconsole": {
    "error": "prefilter_no_pkg_or_tests",
@@ -23380,6 +23572,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796391742
+  },
+  "tj-django__django-view-breadcrumbs": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1796700824
   },
   "tjiiv-cprg__EPro-PnP": {
    "error": "prefilter_no_pkg_or_tests",
@@ -25468,6 +25665,18 @@
    "status": "rejected",
    "ts": 1794083574
   },
+  "zostera__django-icons": {
+   "error": "baseline_failed",
+   "sha": "89cdc3144aa2eeea6a6128767025b3101e24585d",
+   "status": "rejected",
+   "ts": 1796708433
+  },
+  "zostera__django-modeltrans": {
+   "error": "baseline_failed",
+   "sha": "cdc1c00e77441a438332b35240c92d4f16e9c04c",
+   "status": "rejected",
+   "ts": 1796708433
+  },
   "zou-group__textgrad": {
    "error": "heavy_deps_rejected",
    "sha": "75e912e210864b61999781778cdf756d4468120f",
@@ -25521,164 +25730,234 @@
  "inflight": {},
  "queue": [
   {
-   "name": "jimporter__bfg9000",
-   "stars": 84,
-   "url": "https://github.com/jimporter/bfg9000"
+   "name": "PolyU-ChenLab__ETBench",
+   "stars": 73,
+   "url": "https://github.com/PolyU-ChenLab/ETBench"
   },
   {
-   "name": "skylerknecht__messenger",
-   "stars": 84,
-   "url": "https://github.com/skylerknecht/messenger"
+   "name": "joaohenry23__GOES",
+   "stars": 73,
+   "url": "https://github.com/joaohenry23/GOES"
   },
   {
-   "name": "colour-science__colour-datasets",
-   "stars": 83,
-   "url": "https://github.com/colour-science/colour-datasets"
+   "name": "jupyterhub__ltiauthenticator",
+   "stars": 73,
+   "url": "https://github.com/jupyterhub/ltiauthenticator"
   },
   {
-   "name": "zostera__django-modeltrans",
-   "stars": 82,
-   "url": "https://github.com/zostera/django-modeltrans"
+   "name": "kraken-tech__django-subatomic",
+   "stars": 73,
+   "url": "https://github.com/kraken-tech/django-subatomic"
   },
   {
-   "name": "meta-pytorch__dist_moe",
-   "stars": 82,
-   "url": "https://github.com/meta-pytorch/dist_moe"
+   "name": "linkml__schema-automator",
+   "stars": 72,
+   "url": "https://github.com/linkml/schema-automator"
   },
   {
-   "name": "catalystneuro__neuroconv",
-   "stars": 82,
-   "url": "https://github.com/catalystneuro/neuroconv"
+   "name": "AmbitionEng__django-pgbulk",
+   "stars": 72,
+   "url": "https://github.com/AmbitionEng/django-pgbulk"
   },
   {
-   "name": "IntelPython__mkl-service",
-   "stars": 81,
-   "url": "https://github.com/IntelPython/mkl-service"
+   "name": "cq674350529__pocs_slides",
+   "stars": 72,
+   "url": "https://github.com/cq674350529/pocs_slides"
   },
   {
-   "name": "Aristotle-Metadata-Enterprises__django-garnett",
-   "stars": 81,
-   "url": "https://github.com/Aristotle-Metadata-Enterprises/django-garnett"
+   "name": "chili-lab__LT2",
+   "stars": 72,
+   "url": "https://github.com/chili-lab/LT2"
   },
   {
-   "name": "numpy__numtype",
-   "stars": 81,
-   "url": "https://github.com/numpy/numtype"
+   "name": "alliedmodders__ambuild",
+   "stars": 71,
+   "url": "https://github.com/alliedmodders/ambuild"
   },
   {
-   "name": "pymmcore-plus__napari-micromanager",
-   "stars": 81,
-   "url": "https://github.com/pymmcore-plus/napari-micromanager"
+   "name": "scrapy__itemadapter",
+   "stars": 71,
+   "url": "https://github.com/scrapy/itemadapter"
   },
   {
-   "name": "hanjinliu__tabulous",
-   "stars": 80,
-   "url": "https://github.com/hanjinliu/tabulous"
+   "name": "elithrar__samshush",
+   "stars": 71,
+   "url": "https://github.com/elithrar/samshush"
   },
   {
-   "name": "jupyterhub__nativeauthenticator",
-   "stars": 80,
-   "url": "https://github.com/jupyterhub/nativeauthenticator"
+   "name": "pygbe__pygbe",
+   "stars": 71,
+   "url": "https://github.com/pygbe/pygbe"
   },
   {
-   "name": "dymmond__asyncmq",
-   "stars": 80,
-   "url": "https://github.com/dymmond/asyncmq"
+   "name": "qcscine__chemoton",
+   "stars": 71,
+   "url": "https://github.com/qcscine/chemoton"
   },
   {
-   "name": "dss-extensions__DSS-Python",
-   "stars": 80,
-   "url": "https://github.com/dss-extensions/DSS-Python"
+   "name": "Mellanox__linux-sysinfo-snapshot",
+   "stars": 71,
+   "url": "https://github.com/Mellanox/linux-sysinfo-snapshot"
   },
   {
-   "name": "spurin__xmldataset",
-   "stars": 80,
-   "url": "https://github.com/spurin/xmldataset"
+   "name": "niftylab__laygo2",
+   "stars": 71,
+   "url": "https://github.com/niftylab/laygo2"
   },
   {
-   "name": "sacalon__sacalon",
-   "stars": 79,
-   "url": "https://github.com/sacalon/sacalon"
+   "name": "tinyerp__odooly",
+   "stars": 70,
+   "url": "https://github.com/tinyerp/odooly"
   },
   {
-   "name": "pyiron__executorlib",
-   "stars": 79,
-   "url": "https://github.com/pyiron/executorlib"
+   "name": "hongkunyoo__jupyterflow",
+   "stars": 70,
+   "url": "https://github.com/hongkunyoo/jupyterflow"
   },
   {
-   "name": "andrewtavis__kwx",
-   "stars": 79,
-   "url": "https://github.com/andrewtavis/kwx"
+   "name": "ZoomBili__OpCore-Simplify-CN",
+   "stars": 70,
+   "url": "https://github.com/ZoomBili/OpCore-Simplify-CN"
   },
   {
-   "name": "awesomebytes__rclcppyy",
-   "stars": 78,
-   "url": "https://github.com/awesomebytes/rclcppyy"
+   "name": "maxirobaina__django-firebird",
+   "stars": 70,
+   "url": "https://github.com/maxirobaina/django-firebird"
   },
   {
-   "name": "feincms__form-designer",
-   "stars": 78,
-   "url": "https://github.com/feincms/form-designer"
+   "name": "dask-contrib__dask-awkward",
+   "stars": 70,
+   "url": "https://github.com/dask-contrib/dask-awkward"
   },
   {
-   "name": "Lombiq__Tailwind-Agent-Skills",
-   "stars": 78,
-   "url": "https://github.com/Lombiq/Tailwind-Agent-Skills"
+   "name": "GalacticDynamics__unxt",
+   "stars": 70,
+   "url": "https://github.com/GalacticDynamics/unxt"
   },
   {
-   "name": "fat-forensics__fat-forensics",
-   "stars": 77,
-   "url": "https://github.com/fat-forensics/fat-forensics"
+   "name": "yfukai__laptrack",
+   "stars": 69,
+   "url": "https://github.com/yfukai/laptrack"
   },
   {
-   "name": "IntelPython__mkl_fft",
-   "stars": 77,
-   "url": "https://github.com/IntelPython/mkl_fft"
+   "name": "hao-ai-lab__flash-attention-fp4",
+   "stars": 69,
+   "url": "https://github.com/hao-ai-lab/flash-attention-fp4"
   },
   {
-   "name": "hanjinliu__whitecanvas",
-   "stars": 76,
-   "url": "https://github.com/hanjinliu/whitecanvas"
+   "name": "5T33Z0__AppleALC-Guides",
+   "stars": 68,
+   "url": "https://github.com/5T33Z0/AppleALC-Guides"
   },
   {
-   "name": "conda-forge__conda-forge-pinning-feedstock",
-   "stars": 76,
-   "url": "https://github.com/conda-forge/conda-forge-pinning-feedstock"
+   "name": "Alcampopiano__hypothesize",
+   "stars": 68,
+   "url": "https://github.com/Alcampopiano/hypothesize"
   },
   {
-   "name": "tj-django__django-view-breadcrumbs",
-   "stars": 76,
-   "url": "https://github.com/tj-django/django-view-breadcrumbs"
+   "name": "zichenwang01__relaxed-boundary",
+   "stars": 68,
+   "url": "https://github.com/zichenwang01/relaxed-boundary"
   },
   {
-   "name": "zostera__django-icons",
-   "stars": 76,
-   "url": "https://github.com/zostera/django-icons"
+   "name": "dymmond__lilya",
+   "stars": 68,
+   "url": "https://github.com/dymmond/lilya"
   },
   {
-   "name": "MassimoCimmino__pygfunction",
-   "stars": 75,
-   "url": "https://github.com/MassimoCimmino/pygfunction"
+   "name": "django__code.djangoproject.com",
+   "stars": 68,
+   "url": "https://github.com/django/code.djangoproject.com"
   },
   {
-   "name": "UMxYTL-AI-Labs__MalayMMLU",
-   "stars": 75,
-   "url": "https://github.com/UMxYTL-AI-Labs/MalayMMLU"
+   "name": "PlotPyStack__guidata",
+   "stars": 68,
+   "url": "https://github.com/PlotPyStack/guidata"
   },
   {
-   "name": "ros-visualization__rqt",
-   "stars": 75,
-   "url": "https://github.com/ros-visualization/rqt"
+   "name": "rcsb__py-rcsbsearchapi",
+   "stars": 67,
+   "url": "https://github.com/rcsb/py-rcsbsearchapi"
   },
   {
-   "name": "craigfrancis__audio-detect",
-   "stars": 74,
-   "url": "https://github.com/craigfrancis/audio-detect"
+   "name": "ilanschnell__perfect-hash",
+   "stars": 67,
+   "url": "https://github.com/ilanschnell/perfect-hash"
   },
   {
-   "name": "iluvcapra__py-ptsl",
-   "stars": 74,
-   "url": "https://github.com/iluvcapra/py-ptsl"
+   "name": "broadinstitute__pyqtl",
+   "stars": 67,
+   "url": "https://github.com/broadinstitute/pyqtl"
+  },
+  {
+   "name": "yaolinli__TimeChat-Captioner",
+   "stars": 67,
+   "url": "https://github.com/yaolinli/TimeChat-Captioner"
+  },
+  {
+   "name": "astropy__regions",
+   "stars": 66,
+   "url": "https://github.com/astropy/regions"
+  },
+  {
+   "name": "jefftriplett__dotfiles",
+   "stars": 66,
+   "url": "https://github.com/jefftriplett/dotfiles"
+  },
+  {
+   "name": "cordelster__mesh-metrics",
+   "stars": 66,
+   "url": "https://github.com/cordelster/mesh-metrics"
+  },
+  {
+   "name": "geigr__ipytone",
+   "stars": 66,
+   "url": "https://github.com/geigr/ipytone"
+  },
+  {
+   "name": "CliDyn__climsight",
+   "stars": 66,
+   "url": "https://github.com/CliDyn/climsight"
+  },
+  {
+   "name": "oasis-open__cti-stix-validator",
+   "stars": 65,
+   "url": "https://github.com/oasis-open/cti-stix-validator"
+  },
+  {
+   "name": "gc-os-ai__pyaptamer",
+   "stars": 65,
+   "url": "https://github.com/gc-os-ai/pyaptamer"
+  },
+  {
+   "name": "wolph__django-statsd",
+   "stars": 65,
+   "url": "https://github.com/wolph/django-statsd"
+  },
+  {
+   "name": "zivid__zivid-python",
+   "stars": 65,
+   "url": "https://github.com/zivid/zivid-python"
+  },
+  {
+   "name": "AmbitionEng__django-pgtransaction",
+   "stars": 64,
+   "url": "https://github.com/AmbitionEng/django-pgtransaction"
+  },
+  {
+   "name": "Xushnudd__flask_web",
+   "stars": 64,
+   "url": "https://github.com/Xushnudd/flask_web"
+  },
+  {
+   "name": "aldebaran__qibuild",
+   "stars": 64,
+   "url": "https://github.com/aldebaran/qibuild"
+  },
+  {
+   "name": "biotite-dev__hydride",
+   "stars": 64,
+   "url": "https://github.com/biotite-dev/hydride"
   }
  ]
 }
