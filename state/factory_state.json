@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 4,
-  "page": 4
+  "combo": 9,
+  "page": 8
  },
- "cycles": 121,
+ "cycles": 122,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -300,6 +300,11 @@
    "status": "mined",
    "ts": 1792292933
   },
+  "ANSSI-FR__chipsec-check": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754621
+  },
   "ARC-MX__sgcc_electricity_new": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -505,6 +510,11 @@
    "sha": "74eb3445d2841a4e5f7ea3a6ce60fa6e7a833f1c",
    "status": "rejected",
    "ts": 1792487956
+  },
+  "AhmadHassan-BTed__MyAgentIsSchizophrenic": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754626
   },
   "AhmadHassan-BTed__RainGen-RainGenerator": {
    "kill_rate": 0.54,
@@ -1410,6 +1420,12 @@
    "status": "rejected",
    "ts": 1793737859
   },
+  "ChiaoAnChang__civic_pay": {
+   "error": "baseline_failed",
+   "sha": "999677c5c2dcd6ef3cd2d052736efa0f28d8e026",
+   "status": "rejected",
+   "ts": 1797760506
+  },
   "ChrisHayduk__minAlphaFold2": {
    "error": "heavy_deps_rejected",
    "sha": "5c739c1100e65e4303831798314cad307408f769",
@@ -1880,6 +1896,13 @@
    "sha": "552aa2e9d01a5d8ff7cbd5c2aecd544a4e20a6f6",
    "status": "mined",
    "ts": 1797625946
+  },
+  "Descanonge__tol_colors": {
+   "kill_rate": 0.184,
+   "killed": 19,
+   "sha": "4834ac3e9652a9c5bcb7183197d8d8db71846288",
+   "status": "mined",
+   "ts": 1797760506
   },
   "DestinyLinker__MingLi-Bench": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2710,6 +2733,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794871491
+  },
+  "Gradiated__grad": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754625
   },
   "GrahamDumpleton__wrapt": {
    "kill_rate": 0.573,
@@ -3574,6 +3602,11 @@
    "status": "rejected",
    "ts": 1793744216
   },
+  "JoasASantos__artex-arsenal-kit": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754640
+  },
   "Johnserf-Seed__f2": {
    "kill_rate": 0.36,
    "killed": 72,
@@ -3621,6 +3654,11 @@
    "sha": "6ce6d81892c4013e1f3da52665b8a86e3e406aad",
    "status": "mined",
    "ts": 1795782385
+  },
+  "Jugran__lyrics-in-terminal": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754637
   },
   "JulesBelveze__concepcy": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3762,6 +3800,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796921635
+  },
+  "Kianuni__AppleFlow": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754641
   },
   "Kilo-Org__kilo-marketplace": {
    "error": "prefilter_no_pkg_or_tests",
@@ -8054,6 +8097,11 @@
    "status": "rejected",
    "ts": 1793611958
   },
+  "Vladimir-Human__ru-marketplace-mcp": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754641
+  },
   "VowpalWabbit__coba": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8571,6 +8619,12 @@
    "status": "rejected",
    "ts": 1793221550
   },
+  "ZhangJiening__ERLeadPlatform": {
+   "error": "baseline_failed",
+   "sha": "81e71ceabdd6e4c32e5446a677d54887187d628b",
+   "status": "rejected",
+   "ts": 1797760506
+  },
   "ZhangRui111__RayCloudSim": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8809,6 +8863,12 @@
    "sha": "24ee0f03490c0a6607e4d6fd960a791d1a7ff50f",
    "status": "mined",
    "ts": 1795257517
+  },
+  "adhikasp__mcp-client-cli": {
+   "error": "baseline_failed",
+   "sha": "057f3f82dec60317facbefe42ea0fa0f48332775",
+   "status": "rejected",
+   "ts": 1797760506
   },
   "adityaprasad-sudo__ExploreSingapore": {
    "error": "prefilter_no_pkg_or_tests",
@@ -9546,6 +9606,11 @@
    "sha": "fca7c4bffd8d77b64b3793fa56a27fa68b9db199",
    "status": "mined",
    "ts": 1796473454
+  },
+  "amazon-far__Ora": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754635
   },
   "amazon-ion__ion-python": {
    "error": "install_failed",
@@ -10334,6 +10399,11 @@
    "status": "mined",
    "ts": 1797376534
   },
+  "aws-ia__terraform-aws-control_tower_account_factory": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754634
+  },
   "aws-neuron__nki-library": {
    "error": "install_failed",
    "sha": "7c9c5314a94c4e78c706d62c0237f6bfbcd8df3e",
@@ -10544,6 +10614,11 @@
    "status": "rejected",
    "ts": 1794389297
   },
+  "banto6__haier": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754630
+  },
   "baristaze__swe_guidelines": {
    "error": "install_failed",
    "sha": "940faada10327e1895563b3f98560e3eb04bdfe6",
@@ -10611,6 +10686,11 @@
    "sha": "21b3c2a2690de43334e7a3f2abf82ef574de7070",
    "status": "rejected",
    "ts": 1793308600
+  },
+  "bcornelusse__openDAM": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754624
   },
   "bcurts__agentchattr": {
    "error": "prefilter_no_pkg_or_tests",
@@ -10789,6 +10869,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793912775
+  },
+  "billxbf__ReWOO": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754630
   },
   "billy-enrizky__openbrowser-ai": {
    "error": "baseline_failed",
@@ -12654,6 +12739,13 @@
    "status": "rejected",
    "ts": 1793524688
   },
+  "daijro__browserforge": {
+   "kill_rate": 0.667,
+   "killed": 376,
+   "sha": "e94928bd5acf1f280936b9532c304a8779e2e00d",
+   "status": "mined",
+   "ts": 1797760506
+  },
   "dailenson__SDT": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -13699,6 +13791,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794518959
+  },
+  "ds-kimi__keytremor": {
+   "error": "heavy_deps_rejected",
+   "sha": "3b2b4e441e1378511ba2fba82f2fbcf9f2514f8f",
+   "status": "rejected",
+   "ts": 1797760506
   },
   "dsphper__lanhu-mcp": {
    "kill_rate": 1.0,
@@ -15108,6 +15206,12 @@
    "status": "rejected",
    "ts": 1792868310
   },
+  "fossasia__eventyay-interpretation": {
+   "error": "baseline_failed",
+   "sha": "23164ed98dc836df73fa5fe5b2e4f1fdf3a651ba",
+   "status": "rejected",
+   "ts": 1797760506
+  },
   "fossasia__eventyay-veditor": {
    "error": "baseline_failed",
    "sha": "1085313b6c8ca91f7aeafda375b5ab83afcbf780",
@@ -15181,6 +15285,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795776873
+  },
+  "freelawproject__courtlistener-api-client": {
+   "kill_rate": 0.853,
+   "killed": 424,
+   "sha": "675107356a643bb1c3f0d8296e2681ee583e1c33",
+   "status": "mined",
+   "ts": 1797760506
   },
   "freelawproject__courts-db": {
    "error": "prefilter_no_pkg_or_tests",
@@ -15379,6 +15490,11 @@
    "sha": "ff75a10af1bce2baf4f83cc2b059c7fba6dc081c",
    "status": "mined",
    "ts": 1797590692
+  },
+  "garylab__MakeMoneyWithAI": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754627
   },
   "gatagat__lap": {
    "error": "prefilter_no_pkg_or_tests",
@@ -16595,6 +16711,11 @@
    "status": "rejected",
    "ts": 1795039122
   },
+  "holjab__AutoMorph": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754639
+  },
   "holoviz__holoviews": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -16918,6 +17039,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792694056
+  },
+  "i-am-y__Harmonia": {
+   "kill_rate": 0.075,
+   "killed": 110,
+   "sha": "47c6f1ebb12a5608eb129a022eca59056a4b9699",
+   "status": "mined",
+   "ts": 1797760506
   },
   "iMerica__dj-rest-auth": {
    "error": "prefilter_no_pkg_or_tests",
@@ -18655,6 +18783,11 @@
    "status": "rejected",
    "ts": 1792749939
   },
+  "khanhduytran0__3uFPSync": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754631
+  },
   "kharvd__gpt-cli": {
    "kill_rate": 0.114,
    "killed": 51,
@@ -18797,6 +18930,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793698542
+  },
+  "kobimusic__dettato": {
+   "error": "heavy_deps_rejected",
+   "sha": "097b0bd3061ff367e36d4f9a1b9970aa0a62ae1a",
+   "status": "rejected",
+   "ts": 1797760506
   },
   "kochelmonster__larch-pickle": {
    "error": "install_failed",
@@ -19962,6 +20101,11 @@
    "status": "rejected",
    "ts": 1797018254
   },
+  "maobao-ai__banana3-25d-parallax": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754627
+  },
   "mapbox__make-surface": {
    "error": "baseline_failed",
    "sha": "a840e0c9530a9632e1c02637ba90299358698cd7",
@@ -20456,6 +20600,11 @@
    "status": "rejected",
    "ts": 1794135318
   },
+  "mezbaul-h__june": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754631
+  },
   "mfogel__django-timezone-field": {
    "error": "baseline_failed",
    "sha": "d568270af05af26b99e3d33aebc57af9771090a1",
@@ -20549,6 +20698,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795523507
+  },
+  "microsoft__RepoLaunch": {
+   "kill_rate": 0.12,
+   "killed": 52,
+   "sha": "241a3eb78e8865c95768e5135ae05b58fbcd991e",
+   "status": "mined",
+   "ts": 1797760506
   },
   "microsoft__ResearchStudio": {
    "error": "prefilter_no_pkg_or_tests",
@@ -20698,6 +20854,13 @@
    "sha": "a6d3b38a80236e48a94134c819c6a53a9c129fe3",
    "status": "rejected",
    "ts": 1795257517
+  },
+  "mikutyan4__P-Accept": {
+   "kill_rate": 0.577,
+   "killed": 45,
+   "sha": "9051b98b2915ea2f1e1dae8ccd933f5efa147f88",
+   "status": "mined",
+   "ts": 1797760506
   },
   "millylee__anyrouter-check-in": {
    "kill_rate": 0.119,
@@ -21436,6 +21599,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797427863
+  },
+  "mylazily__ziyuanzhan": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754641
   },
   "mzupan__nagios-plugin-mongodb": {
    "error": "prefilter_no_pkg_or_tests",
@@ -22730,6 +22898,13 @@
    "status": "rejected",
    "ts": 1794049532
   },
+  "ovh__python-ovh": {
+   "kill_rate": 0.92,
+   "killed": 161,
+   "sha": "9a8a8352dbd6cd0ade3a01cced83f03312560201",
+   "status": "mined",
+   "ts": 1797760506
+  },
   "ovshake__nano-vllm": {
    "error": "heavy_deps_rejected",
    "sha": "eda71a72ed0cb7e734794172388f758cc85d0444",
@@ -23329,6 +23504,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792284972
+  },
+  "pnnl__deimos": {
+   "kill_rate": 0.468,
+   "killed": 109,
+   "sha": "b1a1b2c07824e67f5c219e153c22c076facf07fd",
+   "status": "mined",
+   "ts": 1797760506
   },
   "poetry-core": {
    "status": "manual",
@@ -29045,6 +29227,11 @@
    "status": "rejected",
    "ts": 1795988791
   },
+  "xzx34__PaperDraw": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797754634
+  },
   "yafuly__MAGE": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -29897,79 +30084,10 @@
  "inflight": {},
  "queue": [
   {
-   "name": "Descanonge__tol_colors",
-   "stars": 41,
-   "url": "https://github.com/Descanonge/tol_colors"
-  },
-  {
-   "name": "pnnl__deimos",
-   "stars": 41,
-   "url": "https://github.com/pnnl/deimos"
-  },
-  {
-   "name": "ANSSI-FR__chipsec-check",
-   "stars": 51,
-   "url": "https://github.com/ANSSI-FR/chipsec-check"
-  },
-  {
+   "attempts": 1,
    "name": "mpgn__pyclishot",
-   "stars": 47,
+   "stars": 0,
    "url": "https://github.com/mpgn/pyclishot"
-  },
-  {
-   "name": "freelawproject__courtlistener-api-client",
-   "stars": 46,
-   "url": "https://github.com/freelawproject/courtlistener-api-client"
-  },
-  {
-   "name": "bcornelusse__openDAM",
-   "stars": 40,
-   "url": "https://github.com/bcornelusse/openDAM"
-  },
-  {
-   "name": "Gradiated__grad",
-   "stars": 1509,
-   "url": "https://github.com/Gradiated/grad"
-  },
-  {
-   "name": "mikutyan4__P-Accept",
-   "stars": 1417,
-   "url": "https://github.com/mikutyan4/P-Accept"
-  },
-  {
-   "name": "AhmadHassan-BTed__MyAgentIsSchizophrenic",
-   "stars": 1388,
-   "url": "https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic"
-  },
-  {
-   "name": "maobao-ai__banana3-25d-parallax",
-   "stars": 1359,
-   "url": "https://github.com/maobao-ai/banana3-25d-parallax"
-  },
-  {
-   "name": "garylab__MakeMoneyWithAI",
-   "stars": 1354,
-   "url": "https://github.com/garylab/MakeMoneyWithAI"
-  },
-  {
-   "name": "fossasia__eventyay-interpretation",
-   "stars": 1557,
-   "url": "https://github.com/fossasia/eventyay-interpretation"
-  },
-  {
-   "name": "daijro__browserforge",
-   "stars": 1364,
-   "url": "https://github.com/daijro/browserforge"
-  },
-  {
-   "name": "banto6__haier",
-   "stars": 1285,
-   "url": "https://github.com/banto6/haier"
-  },
-  {
-   "name": "billxbf__ReWOO",
-   "stars": 945,
-   "url": "https://github.com/billxbf/ReWOO"
   }
  ]
 }
