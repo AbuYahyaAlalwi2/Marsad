@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 4,
-  "page": 9
+  "combo": 10,
+  "page": 3
  },
- "cycles": 124,
+ "cycles": 125,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -6086,6 +6086,13 @@
    "status": "rejected",
    "ts": 1793216181
   },
+  "PyHDI__Pyverilog": {
+   "kill_rate": 0.01,
+   "killed": 15,
+   "sha": "c2972f5cc669f86cf5d5e69410486cd3a4fcdb70",
+   "status": "mined",
+   "ts": 1797896156
+  },
   "PyMySQL__PyMySQL": {
    "error": "baseline_failed",
    "sha": "7b9584ff127fac3138668b01a321ebace725663c",
@@ -6775,6 +6782,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794077333
+  },
+  "Saganaki22__Pixal3D-ComfyUI": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797890956
   },
   "Sage-PhysicalAI__AnySplat": {
    "error": "prefilter_no_pkg_or_tests",
@@ -11494,6 +11506,11 @@
    "status": "rejected",
    "ts": 1794389295
   },
+  "c3nav__c3nav": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797890957
+  },
   "cachetools": {
    "status": "manual",
    "ts": 1792037000
@@ -13171,6 +13188,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793176578
+  },
+  "dddabtc__winremote-mcp": {
+   "kill_rate": 0.29,
+   "killed": 353,
+   "sha": "a3a18df435f657b092be498cc4c0e576cf40ae36",
+   "status": "mined",
+   "ts": 1797896156
   },
   "ddickmann__vllm-factory": {
    "error": "heavy_deps_rejected",
@@ -21419,6 +21443,11 @@
    "status": "mined",
    "ts": 1796927301
   },
+  "moom1zzziii-glitch__bf1_bot-Optimize": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797890954
+  },
   "moona3k__mlx-qwen3-asr": {
    "error": "baseline_failed",
    "sha": "41878a11cf338c59e13edc84bf4cb35f4b0f3ff6",
@@ -21871,6 +21900,11 @@
    "sha": "937ce511474634826ee085e61412354aff4565bb",
    "status": "mined",
    "ts": 1793744216
+  },
+  "ndragun92__gamedev-craft": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797890954
   },
   "nebari-dev__nebari": {
    "error": "baseline_failed",
@@ -25475,6 +25509,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796552723
+  },
+  "scavio-ai__skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797890954
   },
   "schireson__pytest-alembic": {
    "error": "no_package_found",
@@ -29246,6 +29285,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796467481
+  },
+  "xkqin__SpatialRT": {
+   "error": "heavy_deps_rejected",
+   "sha": "3b7edf2c6f58f0cc3ee71d9f10d74a594a26bd79",
+   "status": "rejected",
+   "ts": 1797896156
   },
   "xmu-xiaoma666__External-Attention-pytorch": {
    "error": "prefilter_no_pkg_or_tests",
