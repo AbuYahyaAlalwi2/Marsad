@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 18,
-  "page": 1
+  "combo": 4,
+  "page": 9
  },
- "cycles": 123,
+ "cycles": 124,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1105,6 +1105,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796315816
+  },
+  "Bndrwe__bob": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797843670
   },
   "BodenAI__ChronoHand": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3460,6 +3465,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797371034
+  },
+  "ItzMeShadow999__BadgeMaxxer": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797843670
   },
   "IuvenisSapiens__ComfyUI_MiniCPM-V-4_5": {
    "error": "prefilter_no_pkg_or_tests",
@@ -17679,6 +17689,13 @@
    "status": "mined",
    "ts": 1795697589
   },
+  "jackwener__bilibili-cli": {
+   "kill_rate": 0.439,
+   "killed": 489,
+   "sha": "0bb2470d44fb26b794d4e160411f36ea7c07d832",
+   "status": "mined",
+   "ts": 1797847312
+  },
   "jackwuwei__gptspeaker": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -26940,6 +26957,11 @@
    "status": "mined",
    "ts": 1795995940
   },
+  "sunfkny__genshin-gacha-export": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797843671
+  },
   "sunmh207__AI-Codereview-Gitlab": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -27790,6 +27812,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794646804
+  },
+  "tongchen126__LiteNPU": {
+   "error": "heavy_deps_rejected",
+   "sha": "0eeaefad19462b9bfd8678c829e9b9df609ca4ad",
+   "status": "rejected",
+   "ts": 1797847312
   },
   "tonybaloney__llm-github-models": {
    "error": "no_package_found",
