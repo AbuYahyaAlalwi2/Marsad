@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 18,
-  "page": 6
+  "combo": 5,
+  "page": 4
  },
- "cycles": 126,
+ "cycles": 127,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1040,6 +1040,12 @@
    "sha": "de3e32633e7cdb05072b48109ba6b940331013d3",
    "status": "rejected",
    "ts": 1792749939
+  },
+  "BeaniePlatform__beanie": {
+   "error": "baseline_failed",
+   "sha": "de3e32633e7cdb05072b48109ba6b940331013d3",
+   "status": "rejected",
+   "ts": 1797976572
   },
   "BedirT__ACM-ICPC-Preparation": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2934,6 +2940,13 @@
    "sha": "aa6246374bf488d8a904c408556def89fab287f0",
    "status": "mined",
    "ts": 1797100163
+  },
+  "HRuiCcc__RuiC-MusicDock": {
+   "kill_rate": 0.206,
+   "killed": 289,
+   "sha": "8ff34bdc0011dab174e3c84b3b31eab061bbb065",
+   "status": "mined",
+   "ts": 1797976572
   },
   "Haimantika__plank-posture": {
    "error": "prefilter_no_pkg_or_tests",
@@ -9660,6 +9673,13 @@
    "status": "mined",
    "ts": 1794398232
   },
+  "alvarobartt__hf-mem": {
+   "kill_rate": 0.717,
+   "killed": 996,
+   "sha": "2ae075d7e9bd2d8df8a609042a5d70f846e7830b",
+   "status": "mined",
+   "ts": 1797976572
+  },
   "alvarobartt__investpy": {
    "error": "baseline_failed",
    "sha": "9eeb6baea386779fdf57e062e3dd2f2264d8a0ee",
@@ -10279,6 +10299,12 @@
    "sha": "c15708a04d3d28e9a1cd50553c456299dbc6d236",
    "status": "rejected",
    "ts": 1792292933
+  },
+  "astra-project__astra-spec": {
+   "error": "no_package_found",
+   "sha": "24ff3ce55a44a746696a36d26e2aa5cdd6d0930a",
+   "status": "rejected",
+   "ts": 1797976572
   },
   "astra-vision__LiDPM": {
    "error": "prefilter_no_pkg_or_tests",
@@ -17380,6 +17406,11 @@
    "sha": "902a761d2b6fe31ee094c63240903bc047718ef8",
    "status": "mined",
    "ts": 1796708433
+  },
+  "ilyautov__humanizer-ru": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1797971398
   },
   "im-anishraj__arnio": {
    "error": "install_failed",
@@ -29461,6 +29492,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797620257
+  },
+  "xuxiaoxiang0721-tech__javmem": {
+   "error": "baseline_failed",
+   "sha": "ad6d16a6cf04b7a13cdf44a46ad83470bfaeeb45",
+   "status": "rejected",
+   "ts": 1797976572
   },
   "xuyecan__alfred-chathub": {
    "error": "prefilter_no_pkg_or_tests",
