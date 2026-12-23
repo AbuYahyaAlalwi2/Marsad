@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 5,
-  "page": 4
+  "combo": 12,
+  "page": 1
  },
- "cycles": 127,
+ "cycles": 128,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -5059,6 +5059,11 @@
    "status": "rejected",
    "ts": 1793051182
   },
+  "NVlabs__GR00T-VisualSim2Real": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015968
+  },
   "NVlabs__GTRS": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -5513,6 +5518,11 @@
    "sha": "c95a63c351fc836c657be71662bc7ced00f8fce7",
    "status": "rejected",
    "ts": 1795045289
+  },
+  "OneBoxCream__DyLoMo-DiT": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015968
   },
   "OneMoh__html-explainer": {
    "error": "prefilter_no_pkg_or_tests",
@@ -11999,6 +12009,11 @@
    "status": "rejected",
    "ts": 1794389306
   },
+  "chenhaoxing__DeMamba": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015970
+  },
   "chenhaoxing__DiffusionInst": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18138,6 +18153,11 @@
    "status": "rejected",
    "ts": 1792615079
   },
+  "jekyc__wig": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015969
+  },
   "jendrikseipp__vulture": {
    "kill_rate": 0.906,
    "killed": 271,
@@ -21628,6 +21648,12 @@
    "status": "mined",
    "ts": 1795825277
   },
+  "moritzkremb__claude-eyes": {
+   "error": "heavy_deps_rejected",
+   "sha": "a5409613b2bfba96147efbebb6c92b400fe305c8",
+   "status": "rejected",
+   "ts": 1798017182
+  },
   "morpho-matters__morpholib": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -22585,6 +22611,11 @@
    "status": "rejected",
    "ts": 1795612220
   },
+  "oil-oil__oil-dev-skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015969
+  },
   "oil-oil__oil-motion": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -22790,6 +22821,11 @@
    "sha": "2d17e551334d906336fde2f4bf44664276e118eb",
    "status": "mined",
    "ts": 1797590692
+  },
+  "openJiuwen-ai__agent-protocol": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015970
   },
   "openJiuwen-ai__skillhub": {
    "error": "prefilter_no_pkg_or_tests",
@@ -23064,6 +23100,11 @@
    "sha": "0abf066c1e5d9d83987986869daa3c2bb23df519",
    "status": "rejected",
    "ts": 1795348762
+  },
+  "oracle__agent-spec": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015968
   },
   "orbingol__NURBS-Python": {
    "kill_rate": 0.282,
@@ -26373,6 +26414,13 @@
    "status": "mined",
    "ts": 1797274871
   },
+  "singer-io__singer-python": {
+   "kill_rate": 0.701,
+   "killed": 377,
+   "sha": "4aab5b5c9be55b30268b2de197ac847d343ff723",
+   "status": "mined",
+   "ts": 1798017182
+  },
   "sippy__b2bua": {
    "kill_rate": 0.067,
    "killed": 93,
@@ -29329,6 +29377,11 @@
    "sha": "1bd0bde1b69a3133ecf1a8f1daf94335df00ce22",
    "status": "rejected",
    "ts": 1797018254
+  },
+  "xiaoguo123456__qc-meteo": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798015969
   },
   "xiaohanc__AnoShip": {
    "error": "install_failed",
