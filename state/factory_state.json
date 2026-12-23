@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 12,
+  "combo": 20,
   "page": 1
  },
- "cycles": 128,
+ "cycles": 129,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1399,6 +1399,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795902313
+  },
+  "Cevanos__CeDesk": {
+   "kill_rate": 0.362,
+   "killed": 21,
+   "sha": "623805550dd1677cf014b2292d83d9c89ccb91dc",
+   "status": "mined",
+   "ts": 1798064646
   },
   "Championchess__A-Tri-Layer-Plugin-to-Improve-Occluded-Detection": {
    "error": "heavy_deps_rejected",
@@ -3728,6 +3735,12 @@
    "status": "rejected",
    "ts": 1793471742
   },
+  "JunLin615__os-optics": {
+   "error": "baseline_failed",
+   "sha": "2fbba19244183b71e2efafab7dbf915e2de35b35",
+   "status": "rejected",
+   "ts": 1798064646
+  },
   "JuneYaooo__lineage-skill": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -4879,6 +4892,16 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792169993
+  },
+  "NJU-LINK__AlphaCrafter": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056101
+  },
+  "NJU-PCALab__R3-Video-Agent": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056104
   },
   "NJUVISION__ResULIC": {
    "error": "prefilter_no_pkg_or_tests",
@@ -6768,6 +6791,11 @@
    "sha": "bec9ff8d6774be637fdd6fd61dde68aca92baeda",
    "status": "rejected",
    "ts": 1792308962
+  },
+  "SENSE-Lab-Security__SplashAds-Countermeasures": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056105
   },
   "SHITIANYU-hue__amai_ocl": {
    "kill_rate": 0.37,
@@ -9283,6 +9311,11 @@
    "status": "rejected",
    "ts": 1794477150
   },
+  "aixcoder-plugin__aiXdecision-4b": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056108
+  },
   "ajenti__ajenti": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -9959,6 +9992,11 @@
    "status": "rejected",
    "ts": 1797582122
   },
+  "ant-intl__Shield-Jev-1.0": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056109
+  },
   "antgroup__MCPScan": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -10101,6 +10139,13 @@
    "sha": "be2ec1841f16c966c65ae0e7599ebbadc725757d",
    "status": "rejected",
    "ts": 1792703141
+  },
+  "arbazsiddiqui__pagecleave": {
+   "kill_rate": 0.348,
+   "killed": 268,
+   "sha": "4fd2ae48bebedca680884c7b07c5754fe3bc4b5e",
+   "status": "mined",
+   "ts": 1798064646
   },
   "archerthegoat__mars-research-assistant": {
    "error": "prefilter_no_pkg_or_tests",
@@ -10981,6 +11026,11 @@
    "status": "mined",
    "ts": 1793444325
   },
+  "bianhongjun38__winws-dpi-shield": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056101
+  },
   "biansy000__MDA": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -11645,6 +11695,11 @@
    "sha": "b4db451c043f1975db0c0437c00e664bbab9a3cd",
    "status": "rejected",
    "ts": 1793268679
+  },
+  "callmevanshh__campusask": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056106
   },
   "callowayproject__bump-my-version": {
    "kill_rate": 0.786,
@@ -14377,6 +14432,13 @@
    "status": "rejected",
    "ts": 1794049532
   },
+  "emsig__emg3d": {
+   "kill_rate": 0.747,
+   "killed": 373,
+   "sha": "d11a3f1ff33a9abc9519773ea00a87ca2a04193a",
+   "status": "mined",
+   "ts": 1798064646
+  },
   "encode__httpcore": {
    "error": "baseline_failed",
    "sha": "10a658221deb38a4c5b16db55ab554b0bf731707",
@@ -15440,6 +15502,12 @@
    "status": "rejected",
    "ts": 1796038742
   },
+  "fralapo__clippyme": {
+   "error": "heavy_deps_rejected",
+   "sha": "00b2f3a9d2b0cca8a77e7a51bc002f026d46d7ce",
+   "status": "rejected",
+   "ts": 1798064646
+  },
   "fralau__mkdocs-mermaid2-plugin": {
    "kill_rate": 0.541,
    "killed": 46,
@@ -16131,6 +16199,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794954366
+  },
+  "google-marketing-solutions__abcds-detector": {
+   "error": "install_failed",
+   "sha": "bb995ae7e2dc7bf358231d10c214bac5a5ed0d53",
+   "status": "rejected",
+   "ts": 1798064646
   },
   "google-research__arxiv-latex-cleaner": {
    "error": "prefilter_no_pkg_or_tests",
@@ -16978,6 +17052,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794266845
+  },
+  "hotjp__long-run-agent": {
+   "kill_rate": 0.244,
+   "killed": 38,
+   "sha": "c6a299871eb54d2d539d71429343db5e522b8ebd",
+   "status": "mined",
+   "ts": 1798064646
   },
   "houtianze__bypy": {
    "error": "prefilter_no_pkg_or_tests",
@@ -18216,6 +18297,12 @@
    "status": "rejected",
    "ts": 1796315821
   },
+  "jiangLLM__Poisson-Init": {
+   "error": "heavy_deps_rejected",
+   "sha": "8d78bf075c2c57a4995b356ad7a330a1f9df756c",
+   "status": "rejected",
+   "ts": 1798064646
+  },
   "jianganbai__FISHER": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18319,6 +18406,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796100249
+  },
+  "jjgoings__McMurchie-Davidson": {
+   "error": "install_failed",
+   "sha": "c0164a46596edffbcad6119db7d458406fa4bca2",
+   "status": "rejected",
+   "ts": 1798064646
   },
   "jkulhanek__tetra-nerf": {
    "kill_rate": 0.074,
@@ -18844,6 +18937,11 @@
    "status": "rejected",
    "ts": 1794877618
   },
+  "kaomei__mouse-pointer-theme-maker": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056102
+  },
   "karanb192__itr-wala": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18985,6 +19083,12 @@
    "sha": "a49a1b8ff339c7b3a17d670609a4592fa0687e31",
    "status": "mined",
    "ts": 1792402523
+  },
+  "kesai-labs__py123d_garage": {
+   "error": "heavy_deps_rejected",
+   "sha": "04286ea5ad29ccf81548a5d7a5017c8802dadfcc",
+   "status": "rejected",
+   "ts": 1798064646
   },
   "ketgo__py-abac": {
    "error": "baseline_failed",
@@ -22643,6 +22747,12 @@
    "status": "rejected",
    "ts": 1794996758
   },
+  "olioDuan__CiteDeck": {
+   "error": "heavy_deps_rejected",
+   "sha": "910897bf22dd04e91b26552991820fcfdda2c6a9",
+   "status": "rejected",
+   "ts": 1798064646
+  },
   "ollama__ollama-python": {
    "kill_rate": 0.49,
    "killed": 126,
@@ -23862,6 +23972,12 @@
    "status": "rejected",
    "ts": 1795902294
   },
+  "posit-dev__mcp-console": {
+   "error": "install_failed",
+   "sha": "30ca544da5b22b4ef7dd933014b037cbb9b90218",
+   "status": "rejected",
+   "ts": 1798064646
+  },
   "posit-dev__py-shiny": {
    "error": "install_failed",
    "sha": "54d733e1d9893632f385cd1e860393271e289659",
@@ -24297,6 +24413,12 @@
    "sha": "6d595e0ac72d0a6ed2fb4aa77ae5f89189667721",
    "status": "mined",
    "ts": 1792920465
+  },
+  "pymss-project__pymss": {
+   "error": "heavy_deps_rejected",
+   "sha": "abc32c932f205801e752b06c6128ffdb7e0936ba",
+   "status": "rejected",
+   "ts": 1798064646
   },
   "pymtl__pymtl3": {
    "error": "prefilter_no_pkg_or_tests",
@@ -25473,6 +25595,11 @@
    "status": "rejected",
    "ts": 1795211409
   },
+  "s1dashu__ip-as-logo-skill": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798056100
+  },
   "sacalon__sacalon": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -26132,6 +26259,12 @@
    "sha": "54bf8d89c065b60f57c8f85308f0c7635f443fd7",
    "status": "rejected",
    "ts": 1797590692
+  },
+  "shantanugoel__chavanni": {
+   "error": "baseline_failed",
+   "sha": "1fc1cfc44cd60f0fc5e7b62c2652d2884add7489",
+   "status": "rejected",
+   "ts": 1798064646
   },
   "shaochenze__calm": {
    "error": "prefilter_no_pkg_or_tests",
@@ -27038,6 +27171,13 @@
    "status": "rejected",
    "ts": 1793698524
   },
+  "stbenjam__skillsaw": {
+   "kill_rate": 0.655,
+   "killed": 19,
+   "sha": "3e6e1d58cc6f1e9b3f7cb89b5848d6f61877ab95",
+   "status": "mined",
+   "ts": 1798064646
+  },
   "stdstu12__YUME": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -27224,6 +27364,12 @@
    "status": "rejected",
    "ts": 1794646779
   },
+  "supernovae__model-lab": {
+   "error": "heavy_deps_rejected",
+   "sha": "03e062dc5d0bd4180b1537f8110b537fe130c250",
+   "status": "rejected",
+   "ts": 1798064646
+  },
   "surendranb__google-analytics-mcp": {
    "kill_rate": 0.113,
    "killed": 106,
@@ -27351,6 +27497,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793996858
+  },
+  "tangyoha__telegram_media_downloader": {
+   "kill_rate": 0.682,
+   "killed": 333,
+   "sha": "761c8b807a7192376633956288f63db4ec13b5cb",
+   "status": "mined",
+   "ts": 1798064646
   },
   "tarasko__picows": {
    "kill_rate": 0.33,
