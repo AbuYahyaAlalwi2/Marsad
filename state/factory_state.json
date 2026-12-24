@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 20,
-  "page": 1
+  "combo": 5,
+  "page": 9
  },
- "cycles": 129,
+ "cycles": 130,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3691,6 +3691,12 @@
    "status": "rejected",
    "ts": 1793480681
   },
+  "Jonnyhlkw__muse-xkit": {
+   "error": "no_package_found",
+   "sha": "72602c6dbecf3ae7927119e6e5e00788a8701705",
+   "status": "rejected",
+   "ts": 1798107953
+  },
   "JorgeMaker__SimpleFOCStudio": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -5140,6 +5146,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794734956
+  },
+  "NVlabs__kda": {
+   "error": "heavy_deps_rejected",
+   "sha": "0fdb470214e5ffe2e299f7b915c5a637dbbbd1ce",
+   "status": "rejected",
+   "ts": 1798107953
   },
   "NVlabs__scene_synthesizer": {
    "error": "heavy_deps_rejected",
@@ -6938,6 +6950,11 @@
    "sha": "af7b8c06f74ee76882ec459fb4b5fbab71693e9a",
    "status": "rejected",
    "ts": 1794439293
+  },
+  "SamPom100__UnusualVolumeDetector": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798102621
   },
   "Samreay__ChainConsumer": {
    "kill_rate": 0.178,
@@ -16687,6 +16704,13 @@
    "status": "rejected",
    "ts": 1794049532
   },
+  "hald__things-mcp": {
+   "kill_rate": 0.867,
+   "killed": 416,
+   "sha": "ca4a569d97a3843ce1084f09171b86ada746013a",
+   "status": "mined",
+   "ts": 1798107953
+  },
   "halsay__ASR-TTS-paper-daily": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18703,6 +18727,11 @@
    "sha": "9c4eee52c51bd734ddd72c223c0a4fd0f6f066b0",
    "status": "rejected",
    "ts": 1793564964
+  },
+  "julien-duponchelle__python-mysql-replication": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798102620
   },
   "junhoyeo__BetterOCR": {
    "kill_rate": 0.007,
@@ -25282,6 +25311,13 @@
    "status": "rejected",
    "ts": 1794734953
   },
+  "rix1337__Quasarr": {
+   "kill_rate": 0.485,
+   "killed": 126,
+   "sha": "ede1e52e653c94c54f004d67b5b06c138e8e27e7",
+   "status": "mined",
+   "ts": 1798107953
+  },
   "rlabbe__filterpy": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -27713,6 +27749,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794954382
+  },
+  "th3jesta__ha-lcars": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798102623
   },
   "thalium__symless": {
    "error": "prefilter_no_pkg_or_tests",
