@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 5,
-  "page": 9
+  "combo": 13,
+  "page": 1
  },
- "cycles": 130,
+ "cycles": 131,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2211,6 +2211,11 @@
    "status": "rejected",
    "ts": 1793524680
   },
+  "ErfanMo77__gltf-research-scenes": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142574
+  },
   "Erotemic__xdoctest": {
    "error": "baseline_failed",
    "sha": "2fcf84929f23170e7a4c8174087a5adb583541e2",
@@ -4116,6 +4121,11 @@
    "status": "rejected",
    "ts": 1794652630
   },
+  "LeoStehlik__no-slop-ui": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142572
+  },
   "LettError__MutatorMath": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -5568,6 +5578,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796467485
+  },
+  "OnlyTerp__TerpPilot": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142574
   },
   "OnlyTerp__hermes-optimization-guide": {
    "error": "prefilter_no_pkg_or_tests",
@@ -8387,6 +8402,11 @@
    "status": "rejected",
    "ts": 1797674981
   },
+  "Wolklaw__AndroidBox": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142573
+  },
   "WollyMonjac__Tiny-2.1": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8455,6 +8475,12 @@
    "sha": "535d56f15fa9fa83ce3ea46faf0c2ad19291fcd8",
    "status": "mined",
    "ts": 1794740554
+  },
+  "XiaoGuai23__cad-operations-skill": {
+   "error": "no_package_found",
+   "sha": "d07528beefccb144b8629253c38d79c53e6cf1d0",
+   "status": "rejected",
+   "ts": 1798148950
   },
   "XiaoLongtaoo__TIGER": {
    "error": "prefilter_no_pkg_or_tests",
@@ -17016,6 +17042,11 @@
    "status": "rejected",
    "ts": 1797012828
   },
+  "hoiliu-0801__DQ-DETR": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142575
+  },
   "holgern__pyedflib": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -17751,6 +17782,11 @@
    "sha": "4feaeee60db51f1f12901efbac3396bb975c4852",
    "status": "mined",
    "ts": 1792350012
+  },
+  "invzfnc__spotify-downloader": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142574
   },
   "inworld-ai__voice-isolator": {
    "error": "heavy_deps_rejected",
@@ -18890,6 +18926,13 @@
    "status": "rejected",
    "ts": 1792169994
   },
+  "jzx05__PaperHarness": {
+   "kill_rate": 0.393,
+   "killed": 33,
+   "sha": "08db1fed64eb153f1c168f89227cf36644e277e9",
+   "status": "mined",
+   "ts": 1798148950
+  },
   "k2-fsa__OmniVoice": {
    "error": "heavy_deps_rejected",
    "sha": "4d5ed0f0621507e8aebd4560bde316549e85c553",
@@ -19883,6 +19926,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797094575
+  },
+  "lingdujieshuo__freefall-windows": {
+   "kill_rate": 0.8,
+   "killed": 24,
+   "sha": "7812d2a648657771d8d686844145329b51460d24",
+   "status": "mined",
+   "ts": 1798148950
   },
   "linggan121__lingling-desktop-pet": {
    "error": "prefilter_no_pkg_or_tests",
@@ -22965,6 +23015,17 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1798015970
+  },
+  "openJiuwen-ai__agent-security": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142571
+  },
+  "openJiuwen-ai__jiuwensymbiosis": {
+   "error": "heavy_deps_rejected",
+   "sha": "8fdc114cec79cab5056566ff2a4ecb2665604d7b",
+   "status": "rejected",
+   "ts": 1798148950
   },
   "openJiuwen-ai__skillhub": {
    "error": "prefilter_no_pkg_or_tests",
@@ -29254,6 +29315,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794871481
+  },
+  "wenxuanzhang1209-cyber__meetdo": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798142574
   },
   "westlake-repl__SaProt": {
    "error": "prefilter_no_pkg_or_tests",
