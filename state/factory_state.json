@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 13,
-  "page": 1
+  "combo": 0,
+  "page": 6
  },
- "cycles": 131,
+ "cycles": 132,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -46,6 +46,11 @@
    "sha": "f86ede35a81830ab6aded9dc745eb291ccd3efe1",
    "status": "rejected",
    "ts": 1792197787
+  },
+  "0xkaka__cf-node-launcher": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798189546
   },
   "0xricksanchez__like-dbg": {
    "kill_rate": 0.736,
@@ -10293,6 +10298,11 @@
    "status": "mined",
    "ts": 1796323881
   },
+  "arthaud__git-dumper": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798189552
+  },
   "artwist-polyakov__polyakov-claude-skills": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -11708,6 +11718,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794871483
+  },
+  "caibinice__ai-quantitative-trading": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798189550
   },
   "caiovicentino__polymarket-mcp-server": {
    "error": "baseline_failed",
@@ -19742,6 +19757,11 @@
    "status": "rejected",
    "ts": 1793388309
   },
+  "leewayworks__guochuang-gps": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798189546
+  },
   "leggedrobotics__rayen": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -20398,6 +20418,12 @@
    "status": "rejected",
    "ts": 1794077340
   },
+  "m3tac0de__home-assistant-sofabaton-x1s": {
+   "error": "install_failed",
+   "sha": "9cabe77e58666cee96ba0242f2545b52078a30f5",
+   "status": "rejected",
+   "ts": 1798195252
+  },
   "mabr3112__riff_diff_protflow": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -20828,6 +20854,13 @@
    "status": "rejected",
    "ts": 1795867166
   },
+  "mazulo__leis-mcp": {
+   "kill_rate": 0.524,
+   "killed": 443,
+   "sha": "3fa3e016ba9a4a72914a787ef493c0f8a7a38756",
+   "status": "mined",
+   "ts": 1798195252
+  },
   "mblayman__homeschool": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -21182,6 +21215,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793524678
+  },
+  "microsoft__chunk-attention": {
+   "error": "baseline_failed",
+   "sha": "dde08ce9031ae9bf9e74f08c32cb549ef5f1340d",
+   "status": "rejected",
+   "ts": 1798195252
   },
   "microsoft__clarity-agent": {
    "error": "baseline_failed",
@@ -22146,6 +22185,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794871484
+  },
+  "narwhal-inference__Narwhal": {
+   "kill_rate": 0.656,
+   "killed": 42,
+   "sha": "eae3ffabc79edcf55fc8193f4f097c9793031514",
+   "status": "mined",
+   "ts": 1798195252
   },
   "nasa-gibs__mrf": {
    "error": "no_package_found",
@@ -25106,6 +25152,11 @@
    "status": "mined",
    "ts": 1792703141
   },
+  "raxwqx__OMNITRACE": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798189546
+  },
   "rayenfeng__riko_project": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -27420,6 +27471,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797843671
+  },
+  "sunlicai__EMT-DLFR": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798189549
   },
   "sunmh207__AI-Codereview-Gitlab": {
    "error": "prefilter_no_pkg_or_tests",
@@ -30121,6 +30177,12 @@
    "status": "rejected",
    "ts": 1794128509
   },
+  "yuanpengtu__VideoAnydoor": {
+   "error": "heavy_deps_rejected",
+   "sha": "60fabadd9ccbaf89056b20c8b5b333bbc0c26d10",
+   "status": "rejected",
+   "ts": 1798195252
+  },
   "yuexuan521__honeypot-blocklist": {
    "error": "baseline_failed",
    "sha": "7ef0ab05a2db140add02448283f1f403273fd882",
@@ -30659,6 +30721,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794683470
+  },
+  "zsh-cn__ghx": {
+   "error": "install_failed",
+   "sha": "1cb24f96ff9e8f4f69c49e7b9b9736edcf693a91",
+   "status": "rejected",
+   "ts": 1798195252
   },
   "ztx888__HaloWebUI": {
    "error": "prefilter_no_pkg_or_tests",
