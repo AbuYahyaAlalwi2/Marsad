@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 0,
-  "page": 6
+  "combo": 6,
+  "page": 4
  },
- "cycles": 132,
+ "cycles": 133,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2780,6 +2780,13 @@
    "status": "rejected",
    "ts": 1793737836
   },
+  "GoogleCloudPlatform__knowledge-compiler": {
+   "kill_rate": 1.0,
+   "killed": 498,
+   "sha": "ab93cc8bf74396617c6583db1dbce7b59e856f36",
+   "status": "mined",
+   "ts": 1798233781
+  },
   "GoogleCloudPlatform__oozie-to-airflow": {
    "error": "baseline_failed",
    "sha": "00e11e220dd78672d364c0cb9be51175231ff6c3",
@@ -3217,6 +3224,11 @@
    "sha": "7a9745570446ad32c63925d1757bdacf051a9a8b",
    "status": "rejected",
    "ts": 1796473454
+  },
+  "HuskerMinion__techo5-dot": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798228470
   },
   "Hyundai-Kia-Connect__kia_uvo": {
    "kill_rate": 0.703,
@@ -8421,6 +8433,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792654652
+  },
+  "WonderLantern__wonder-lantern-z30": {
+   "error": "baseline_failed",
+   "sha": "4902bda6b133f4721a0305b2fa85fb65e9f546b9",
+   "status": "rejected",
+   "ts": 1798233781
   },
   "Wooooooooood__ai-fiction-writer": {
    "error": "prefilter_no_pkg_or_tests",
@@ -18367,6 +18385,13 @@
    "status": "rejected",
    "ts": 1795388475
   },
+  "jiabaobei__memory-bridge": {
+   "kill_rate": 0.539,
+   "killed": 320,
+   "sha": "1dcc9ff1dd6795c8026cd2c2cc93650234279a9e",
+   "status": "mined",
+   "ts": 1798233781
+  },
   "jianchang512__fireredasr-ui": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18924,6 +18949,11 @@
    "sha": "5e6f3d1cdd9c457b8a5be5f7fbfd269d8987bd62",
    "status": "mined",
    "ts": 1794002648
+  },
+  "jwngr__sdow": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798228468
   },
   "jwohlwend__boltz": {
    "error": "heavy_deps_rejected",
@@ -19569,6 +19599,11 @@
    "sha": "e348e567c7020d40020412024f7aa03c38a3bc3e",
    "status": "rejected",
    "ts": 1792574443
+  },
+  "kyuz0__amd-strix-halo-toolboxes": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798228468
   },
   "kyverno__policies": {
    "error": "prefilter_no_pkg_or_tests",
@@ -21085,6 +21120,13 @@
    "sha": "d568270af05af26b99e3d33aebc57af9771090a1",
    "status": "rejected",
    "ts": 1794223268
+  },
+  "mfranzon__print3d": {
+   "kill_rate": 0.524,
+   "killed": 532,
+   "sha": "911ba6197a6389f659430f85ae22c98f7c7550cb",
+   "status": "mined",
+   "ts": 1798233781
   },
   "mfx-inria__anisotropic_appearance_fabrication": {
    "error": "heavy_deps_rejected",
@@ -30571,6 +30613,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795605582
+  },
+  "zhtyyx__ioe": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798228468
   },
   "zhuwenxing__daily_arxiv": {
    "error": "prefilter_no_pkg_or_tests",
