@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 6,
-  "page": 4
+  "combo": 16,
+  "page": 1
  },
- "cycles": 133,
+ "cycles": 134,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -383,6 +383,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797534137
+  },
+  "Abhinavbwj__Claude-skills-for-Computational-Designers": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798274629
   },
   "AboveColin__HA-Jev": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3613,6 +3618,13 @@
    "status": "rejected",
    "ts": 1793559434
   },
+  "JayLZhou__nano-ontology": {
+   "kill_rate": 0.718,
+   "killed": 696,
+   "sha": "1a9e6fd40b69ed61c4c2efce8dca94afac0d377c",
+   "status": "mined",
+   "ts": 1798279806
+  },
   "Jaydee94__kubeseal-webgui": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -5881,6 +5893,13 @@
    "sha": "3116c94de17386d18367ed14e55dd2c7d1c7fe14",
    "status": "mined",
    "ts": 1794917990
+  },
+  "OwenPawling__cerberus-re-skill": {
+   "kill_rate": 0.442,
+   "killed": 290,
+   "sha": "3116c94de17386d18367ed14e55dd2c7d1c7fe14",
+   "status": "mined",
+   "ts": 1798279806
   },
   "PCMDI__cmip6-cmor-tables": {
    "error": "prefilter_no_pkg_or_tests",
@@ -16708,6 +16727,11 @@
    "status": "rejected",
    "ts": 1795819449
   },
+  "h100envy__gem-search": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798274628
+  },
   "h2": {
    "status": "manual",
    "ts": 1792037000
@@ -20871,6 +20895,12 @@
    "status": "rejected",
    "ts": 1796782610
   },
+  "maxmelichov__BlueTTS": {
+   "error": "heavy_deps_rejected",
+   "sha": "261a785c1080dacf0c264208b6c2bbfa5009278d",
+   "status": "rejected",
+   "ts": 1798279806
+  },
   "maxmind__MaxMind-DB-Reader-python": {
    "error": "install_failed",
    "sha": "dea4af18ead9a329c71ffe7eb143d857ea3aee56",
@@ -23262,6 +23292,12 @@
    "sha": "8d83fe9318c5e6ee747c0a4129abf52f0d880eb6",
    "status": "rejected",
    "ts": 1794398232
+  },
+  "openscientist-io__openscientist": {
+   "error": "baseline_failed",
+   "sha": "ac43a2aa68dbf2d9ee3cad8d2ab4ed026757f492",
+   "status": "rejected",
+   "ts": 1798279806
   },
   "openscopeproject__InteractiveHtmlBom": {
    "error": "install_failed",
@@ -29418,6 +29454,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1798142574
+  },
+  "wenyachen__ai-wedding-photo-skill": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798274627
   },
   "westlake-repl__SaProt": {
    "error": "prefilter_no_pkg_or_tests",
