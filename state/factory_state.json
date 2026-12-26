@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 16,
+  "combo": 1,
   "page": 1
  },
- "cycles": 134,
+ "cycles": 135,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2711,6 +2711,11 @@
    "status": "rejected",
    "ts": 1794217817
   },
+  "Gloaming02__silverpalace-auto": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311375
+  },
   "GoatGit__super-survey": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -3105,6 +3110,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795988791
+  },
+  "Hewei603__BeamWeft": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311377
   },
   "HewlettPackard__llmesh": {
    "kill_rate": 0.138,
@@ -3678,6 +3688,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795819454
+  },
+  "Jinyu-Intelligence__Meta-core-DM": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311378
   },
   "JittorRepos__JDiffusion": {
    "error": "prefilter_no_pkg_or_tests",
@@ -5469,6 +5484,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797534136
+  },
+  "Nullapse__YanShen": {
+   "error": "install_failed",
+   "sha": "e8c917c7d6a621b9c633177ecd8fa31ac092fe89",
+   "status": "rejected",
+   "ts": 1798316603
   },
   "NxRLab__ModernRobotics": {
    "error": "prefilter_no_pkg_or_tests",
@@ -7661,6 +7682,11 @@
    "sha": "0aecba08943dccad44aafe3f6246c13d285d0c93",
    "status": "mined",
    "ts": 1794083574
+  },
+  "TaoCosmo-Dev__STM32_AutoDebug_Universal_Kit": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311376
   },
   "TattaBio__gLM2": {
    "error": "prefilter_no_pkg_or_tests",
@@ -13352,6 +13378,12 @@
    "status": "mined",
    "ts": 1793480681
   },
+  "davnords__VGGT-Mu": {
+   "error": "heavy_deps_rejected",
+   "sha": "2d751cfeae4b48b42579ab63f0b91a3092c46676",
+   "status": "rejected",
+   "ts": 1798316603
+  },
   "daymade__claude-code-skills": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -17239,6 +17271,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796467475
+  },
+  "huawolf__news-agent": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311374
   },
   "huggingface__accelerate": {
    "error": "heavy_deps_rejected",
@@ -23457,6 +23494,11 @@
    "status": "mined",
    "ts": 1795133157
   },
+  "orhun__batatui": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311375
+  },
   "originalankur__GenerateAgents.md": {
    "kill_rate": 0.384,
    "killed": 48,
@@ -25484,6 +25526,11 @@
    "sha": "41d5a8d34f92c3ec3df11e7e7b82229a034050e6",
    "status": "rejected",
    "ts": 1795908674
+  },
+  "ripmilla__netwalk": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311376
   },
   "riscv__riscv-opcodes": {
    "error": "baseline_failed",
@@ -30165,6 +30212,11 @@
    "status": "mined",
    "ts": 1794439293
   },
+  "yksen__fit3-toolkit": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798311378
+  },
   "ylabo0717__iPhone-3D-Reconstruction": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -30376,6 +30428,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795430910
+  },
+  "zachurban__The-Party-Line": {
+   "kill_rate": 0.617,
+   "killed": 190,
+   "sha": "0e3149adf6989f6c5481f43074d80e0a992228bf",
+   "status": "mined",
+   "ts": 1798316603
   },
   "zai-org__ChatGLM3": {
    "error": "prefilter_no_pkg_or_tests",
@@ -30868,5 +30927,12 @@
   }
  },
  "inflight": {},
- "queue": []
+ "queue": [
+  {
+   "attempts": 1,
+   "name": "BAAI-Brain-Inspired-Group__braintoken",
+   "stars": 0,
+   "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken"
+  }
+ ]
 }
