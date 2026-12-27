@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 8,
-  "page": 3
+  "combo": 16,
+  "page": 6
  },
- "cycles": 136,
+ "cycles": 137,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1689,6 +1689,11 @@
    "sha": "a6ae7e1cf5998b69bd06e9d9a363f20a5f97fa93",
    "status": "rejected",
    "ts": 1795348762
+  },
+  "CyberTofue__Superintelligence-1": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798397800
   },
   "Cypas__splatoon3-nso": {
    "error": "prefilter_no_pkg_or_tests",
@@ -6929,6 +6934,11 @@
    "status": "rejected",
    "ts": 1795902313
   },
+  "SSS-Sunshine__QwenDive": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798397799
+  },
   "SWE-agent__SWE-ReX": {
    "kill_rate": 0.276,
    "killed": 63,
@@ -8865,6 +8875,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794041338
+  },
+  "Zefan-Cai__LastKV": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798397802
   },
   "Zehong-Ma__ComfyUI-MagCache": {
    "error": "prefilter_no_pkg_or_tests",
@@ -10938,6 +10953,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797754630
+  },
+  "baowenbo__DAIN": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798397801
   },
   "baristaze__swe_guidelines": {
    "error": "install_failed",
@@ -15232,6 +15252,12 @@
    "status": "mined",
    "ts": 1795133157
   },
+  "fastuuid__fastuuid": {
+   "error": "no_package_found",
+   "sha": "9386bb0a5f55dbd600b410a4adea8cde1f3e6dd4",
+   "status": "rejected",
+   "ts": 1798397874
+  },
   "fat-forensics__fat-forensics": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -19425,6 +19451,11 @@
    "sha": "ba5133ef13f49e27d262df47b5639277559c1816",
    "status": "rejected",
    "ts": 1793704956
+  },
+  "kiteretsu903__codex-please-stop-overdefending": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798397799
   },
   "kitft__funsearch": {
    "kill_rate": 0.094,
@@ -26843,6 +26874,12 @@
    "status": "mined",
    "ts": 1797274871
   },
+  "simulacra-inc__chibi-tts": {
+   "error": "heavy_deps_rejected",
+   "sha": "3434ee5d6ce0ce844a524ae7e73387c321b34867",
+   "status": "rejected",
+   "ts": 1798397874
+  },
   "singer-io__singer-python": {
    "kill_rate": 0.701,
    "killed": 377,
@@ -28499,6 +28536,11 @@
    "sha": "0eeaefad19462b9bfd8678c829e9b9df609ca4ad",
    "status": "rejected",
    "ts": 1797847312
+  },
+  "tongxuanrui__ai-iteration-cockpit": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798397799
   },
   "tonybaloney__llm-github-models": {
    "error": "no_package_found",
