@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 1,
-  "page": 1
+  "combo": 8,
+  "page": 3
  },
- "cycles": 135,
+ "cycles": 136,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -992,6 +992,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793871110
+  },
+  "BAAI-Brain-Inspired-Group__braintoken": {
+   "error": "no_result",
+   "status": "failed",
+   "ts": 1798361812
   },
   "BAAI-DCAI__Bunny": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3801,6 +3806,11 @@
    "status": "rejected",
    "ts": 1793957212
   },
+  "JunhaoChan0803__ExAbs-JEPA": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798361678
+  },
   "JurajNyiri__HomeAssistant-Tapo-Control": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -4323,6 +4333,12 @@
    "sha": "9b9929f6ddcaccbb2daa566661a27b03c8aabe70",
    "status": "rejected",
    "ts": 1797711589
+  },
+  "Lornatang__srgan": {
+   "error": "heavy_deps_rejected",
+   "sha": "a5b4a6a7460725f9bb110019bde0fe523be734d9",
+   "status": "rejected",
+   "ts": 1798361812
   },
   "Losketch__UnicodeFontSet-magisk-module": {
    "error": "prefilter_no_pkg_or_tests",
@@ -10360,6 +10376,13 @@
    "sha": "ec3df2545360bfdd8696b19c5b8def98dab7a65a",
    "status": "mined",
    "ts": 1796323881
+  },
+  "arsenetar__send2trash": {
+   "kill_rate": 0.295,
+   "killed": 52,
+   "sha": "e15fa44564a27329faaa0d793f533d296ddb12f3",
+   "status": "mined",
+   "ts": 1798361812
   },
   "arthaud__git-dumper": {
    "error": "prefilter_no_pkg_or_tests",
@@ -30927,12 +30950,5 @@
   }
  },
  "inflight": {},
- "queue": [
-  {
-   "attempts": 1,
-   "name": "BAAI-Brain-Inspired-Group__braintoken",
-   "stars": 0,
-   "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken"
-  }
- ]
+ "queue": []
 }
