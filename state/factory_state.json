@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 16,
+  "combo": 1,
   "page": 6
  },
- "cycles": 137,
+ "cycles": 138,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1109,6 +1109,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792568521
+  },
+  "BlackieOnly__virtuoso-floorplan": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451683
   },
   "BlinkDL__RWKV-LM": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2523,6 +2528,11 @@
    "status": "rejected",
    "ts": 1797582119
   },
+  "Fsoft-AIC__Open-Vocabulary-Affordance-Detection-in-3D-Point-Clouds": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451682
+  },
   "FujitsuResearch__OneCompression": {
    "error": "heavy_deps_rejected",
    "sha": "b2c4bcf46eda847280258b30c3dcf95189da7e7c",
@@ -2631,6 +2641,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797791309
+  },
+  "Gamma-Robot__ECHO": {
+   "kill_rate": 0.0,
+   "killed": 0,
+   "sha": "49f0fe1c45a16a188e54e0e1ea70c6732146d2c6",
+   "status": "mined",
+   "ts": 1798457031
   },
   "GammaLabTechnologies__harmonist": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3477,6 +3494,11 @@
    "status": "rejected",
    "ts": 1794432422
   },
+  "Intellindust-AI-Lab__LoopDVR": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451690
+  },
   "InteractiveComputerGraphics__blender-sequence-loader": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -3981,6 +4003,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793087685
+  },
+  "KlingAIResearch__WorldFlow": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451686
   },
   "KlubJagiellonski__pola-backend": {
    "error": "prefilter_no_pkg_or_tests",
@@ -6772,6 +6799,12 @@
    "status": "rejected",
    "ts": 1794877618
   },
+  "Rover1218__nova-1b": {
+   "error": "baseline_failed",
+   "sha": "a1a27b9e58cd5f51ae94120c26020803f074bc92",
+   "status": "rejected",
+   "ts": 1798457031
+  },
   "Rss3208__Visiomaster": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -7965,6 +7998,12 @@
    "status": "rejected",
    "ts": 1792950005
   },
+  "Toolbloxindex__ROUTEKEY": {
+   "error": "heavy_deps_rejected",
+   "sha": "f292776b17e3f683a33cd57c6130d362f6d0fab0",
+   "status": "rejected",
+   "ts": 1798457031
+  },
   "TorBox-App__torbox-media-center": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8000,6 +8039,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795776850
+  },
+  "Tundracally__BeamWeft": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451686
   },
   "TuojingAI__CounterScene": {
    "error": "heavy_deps_rejected",
@@ -9738,6 +9782,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793471737
+  },
+  "alisson-anjos__ComfyUI-MFM": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451687
   },
   "aliyun__aliyun-oss-python-sdk": {
    "error": "baseline_failed",
@@ -13847,6 +13896,11 @@
    "status": "rejected",
    "ts": 1795523500
   },
+  "dj-on-github__py6502": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451690
+  },
   "django-admin-tools__django-admin-tools": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -14205,6 +14259,11 @@
    "status": "rejected",
    "ts": 1797760506
   },
+  "dscao__ikuai": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451686
+  },
   "dsphper__lanhu-mcp": {
    "kill_rate": 1.0,
    "killed": 390,
@@ -14273,6 +14332,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792344052
+  },
+  "dustalov__evalica": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451688
   },
   "dustinkirkland__petname": {
    "error": "prefilter_no_pkg_or_tests",
@@ -16171,6 +16235,11 @@
    "status": "rejected",
    "ts": 1794272635
   },
+  "glm02__arbre-genealogique": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451680
+  },
   "globocom__GloboNetworkAPI": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -16617,6 +16686,11 @@
    "sha": "ff00f2d51a8d84fbb8b70d374d5c38b4e982d3a3",
    "status": "rejected",
    "ts": 1795739674
+  },
+  "gpenessot__pimp-your-portfolio": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451685
   },
   "gpiozero__gpiozero": {
    "kill_rate": 0.584,
@@ -19488,6 +19562,11 @@
    "sha": "e531be36ab905d9bbe92096ca289acafbe78054e",
    "status": "mined",
    "ts": 1793394043
+  },
+  "kjagsadvisors__keeran.ai": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451685
   },
   "kjtsune__embyToLocalPlayer": {
    "error": "prefilter_no_pkg_or_tests",
@@ -23746,6 +23825,11 @@
    "status": "rejected",
    "ts": 1794217820
   },
+  "panandicoding__tryce-research": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451681
+  },
   "pandas-dev__pandas-stubs": {
    "error": "baseline_failed",
    "sha": "96c49cbe8918f14da9bd7e0dfde6fc7767f72f58",
@@ -24095,6 +24179,11 @@
    "sha": "ccc6562f5f2ca2ab4de540712b84b09576f44f78",
    "status": "rejected",
    "ts": 1793962115
+  },
+  "pingdotgg__t3os": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451690
   },
   "pinterest__pinterest-python-sdk": {
    "kill_rate": 0.297,
@@ -26090,6 +26179,13 @@
    "status": "mined",
    "ts": 1794877618
   },
+  "sbryngelson__ANEForge": {
+   "kill_rate": 0.182,
+   "killed": 116,
+   "sha": "018a701c2fe2c3a740e96f23168f80822257d5cf",
+   "status": "mined",
+   "ts": 1798457031
+  },
   "sc-zhang__AlleleFinder": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -27006,6 +27102,12 @@
    "status": "mined",
    "ts": 1794608646
   },
+  "slmonker__ComfyUI-MOSS-Merge-Presets": {
+   "error": "install_failed",
+   "sha": "64084e8c889401e60aed77ebcf5140adef8e95c2",
+   "status": "rejected",
+   "ts": 1798457031
+  },
   "sloev__python-lambdarest": {
    "error": "baseline_failed",
    "sha": "a0733b1fdfa6c5edd62a04f9d53f49814b85283e",
@@ -27813,6 +27915,11 @@
   "tabulate": {
    "status": "manual",
    "ts": 1792037000
+  },
+  "tahiryildiz__insanca": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798451682
   },
   "tahnok__colmi_r02_client": {
    "kill_rate": 0.503,
