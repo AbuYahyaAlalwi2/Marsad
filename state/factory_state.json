@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 1,
-  "page": 6
+  "combo": 8,
+  "page": 8
  },
- "cycles": 138,
+ "cycles": 139,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -297,6 +297,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794432443
+  },
+  "AIpRoBuilder__Utter": {
+   "error": "no_package_found",
+   "sha": "d1149ebd4626ad5b5ae8c2766fe2e6f6d1647342",
+   "status": "rejected",
+   "ts": 1798507202
   },
   "AMAP-ML__SkillClaw": {
    "kill_rate": 0.219,
@@ -7315,6 +7321,11 @@
    "status": "mined",
    "ts": 1797625946
   },
+  "Shimingyi__MotioNet": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798502001
+  },
   "ShinMegamiBoson__OpenPlanter": {
    "kill_rate": 0.392,
    "killed": 89,
@@ -10482,6 +10493,12 @@
    "status": "rejected",
    "ts": 1796315834
   },
+  "ashhart__HKV": {
+   "error": "heavy_deps_rejected",
+   "sha": "847dcc0a90061a7bfcc23b7222962847979747ef",
+   "status": "rejected",
+   "ts": 1798507202
+  },
   "ashishb__adb-enhanced": {
    "error": "baseline_failed",
    "sha": "9036cec64df1238e09fb45403845c820d7759837",
@@ -11464,6 +11481,13 @@
   "boltons": {
    "status": "manual",
    "ts": 1792037000
+  },
+  "bongtrop__hbctool": {
+   "kill_rate": 0.709,
+   "killed": 285,
+   "sha": "c5733cbb9fde7a893188a6e15e002ed128f69b0d",
+   "status": "mined",
+   "ts": 1798507202
   },
   "bonigarcia__context-engineering": {
    "error": "prefilter_no_pkg_or_tests",
@@ -22298,6 +22322,11 @@
    "status": "rejected",
    "ts": 1797496196
   },
+  "muyang520__MuProbe-Agent": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798502001
+  },
   "mvanhorn__panda-panda-panda": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -29755,6 +29784,11 @@
    "sha": "8dac3fc9774df98f5fea7ba6b5d77bdf6d47d482",
    "status": "mined",
    "ts": 1792615079
+  },
+  "win4r__video-director": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798502000
   },
   "windelbouwman__ppci": {
    "error": "license_unknown_rejected",
