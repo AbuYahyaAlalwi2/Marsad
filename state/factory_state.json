@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 17,
-  "page": 1
+  "combo": 2,
+  "page": 2
  },
- "cycles": 140,
+ "cycles": 141,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -169,6 +169,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796777042
+  },
+  "6551Team__opennews-mcp": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798579041
   },
   "69gg__Undefined": {
    "error": "baseline_failed",
@@ -7458,6 +7463,11 @@
    "status": "rejected",
    "ts": 1792568529
   },
+  "SnapHead3D__SnapHead": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798579040
+  },
   "Snaplii-Inc__agent-to-merchant-payments": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -7889,6 +7899,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792520945
+  },
+  "Test-Time-Learning__TTAKit": {
+   "error": "heavy_deps_rejected",
+   "sha": "c68b9118ddd24d2a097a6f7eacf3c051835b4835",
+   "status": "rejected",
+   "ts": 1798582318
   },
   "Textualize__rich-cli": {
    "kill_rate": 0.0,
@@ -8890,6 +8906,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797705061
+  },
+  "Yufan-Du__HPCA27-STEP": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798579039
   },
   "YunGou-Group__yg_quant": {
    "error": "prefilter_no_pkg_or_tests",
@@ -17926,6 +17947,11 @@
    "status": "rejected",
    "ts": 1797502801
   },
+  "inclusionAI__LLaDA3.0-Live": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798579039
+  },
   "inclusionAI__Ming-omni-tts": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -18080,6 +18106,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797427850
+  },
+  "interpretml__FasterRisk": {
+   "kill_rate": 0.19,
+   "killed": 240,
+   "sha": "f53f6cdc85dc394c63a0c7c33aa6219aaf5e3b52",
+   "status": "mined",
+   "ts": 1798582318
   },
   "intrinsic-ai__intrinsic-omts": {
    "error": "baseline_failed",
