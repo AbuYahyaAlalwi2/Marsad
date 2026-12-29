@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 8,
-  "page": 8
+  "combo": 17,
+  "page": 1
  },
- "cycles": 139,
+ "cycles": 140,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -754,6 +754,11 @@
    "status": "mined",
    "ts": 1793617496
   },
+  "AndreaBuzzatti__jarvis": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537393
+  },
   "AndreiDrang__python-rucaptcha": {
    "error": "baseline_failed",
    "sha": "513167e61f20e5e8f1eec450573d17ffe99b95bb",
@@ -1078,6 +1083,11 @@
    "sha": "04c140af24b5d62ff095910c50856d23754f5fe0",
    "status": "rejected",
    "ts": 1797376534
+  },
+  "BenGFly__retina": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537392
   },
   "Bert-JanP__Hunting-Queries-Detection-Rules": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2534,6 +2544,12 @@
    "status": "rejected",
    "ts": 1797582119
   },
+  "Fryyyyy__zeekr_homeassistant": {
+   "error": "install_failed",
+   "sha": "6c9e49a063e4c3aafea21549e56419cf8be9ceae",
+   "status": "rejected",
+   "ts": 1798543348
+  },
   "Fsoft-AIC__Open-Vocabulary-Affordance-Detection-in-3D-Point-Clouds": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -3380,6 +3396,12 @@
    "status": "rejected",
    "ts": 1796507681
   },
+  "IST-DASLab__GSQ": {
+   "error": "heavy_deps_rejected",
+   "sha": "03fc16484c369e3127225615d5e03e8d3a6043e3",
+   "status": "rejected",
+   "ts": 1798543348
+  },
   "IVGSZ__Flash-VStream": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -3599,6 +3621,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793871124
+  },
+  "IvenKooLab__loci": {
+   "kill_rate": 0.647,
+   "killed": 108,
+   "sha": "b90208b09170e0874f133fd7e4000c2c5b7796bb",
+   "status": "mined",
+   "ts": 1798543348
   },
   "J535D165__datahugger": {
    "kill_rate": 0.605,
@@ -4202,6 +4231,11 @@
    "status": "rejected",
    "ts": 1794772036
   },
+  "LearnPrompt__carl-skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537396
+  },
   "LechGrzelak__QuantFinanceBook": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -4765,6 +4799,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792302464
+  },
+  "Mengv0320__muse-hub": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537394
   },
   "MetOffice__simulation-systems": {
    "error": "prefilter_no_pkg_or_tests",
@@ -5340,6 +5379,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792344076
+  },
+  "Nathan-code-development__forge-agent": {
+   "kill_rate": 0.472,
+   "killed": 76,
+   "sha": "0ba66c8baadd4faab25003edf32c98424fdc6a24",
+   "status": "mined",
+   "ts": 1798543348
   },
   "NathanY3G__rp2040-pio-emulator": {
    "kill_rate": 0.486,
@@ -6190,6 +6236,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792826364
+  },
+  "Planet-Factory__claude": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537392
   },
   "PlotPyStack__guidata": {
    "error": "prefilter_no_pkg_or_tests",
@@ -8034,6 +8085,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794389310
+  },
+  "Trinkle23897__karaoke": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537381
   },
   "TristanBilot__mlx-benchmark": {
    "error": "prefilter_no_pkg_or_tests",
@@ -12475,6 +12531,11 @@
    "status": "rejected",
    "ts": 1793349660
   },
+  "citusdata__docker": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537384
+  },
   "cjhutto__vaderSentiment": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -13069,6 +13130,11 @@
    "status": "rejected",
    "ts": 1795605598
   },
+  "cvg__dmap": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537384
+  },
   "cvg__glue-factory": {
    "error": "heavy_deps_rejected",
    "sha": "2d17e3b3bd7d30f0c828d4c4d3eac4ecefbf283d",
@@ -13188,6 +13254,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793524688
+  },
+  "daiemon12__catia-v5-mcp-server": {
+   "error": "install_failed",
+   "sha": "3bb91b71f9fe314340c02f71eddbe9e692375461",
+   "status": "rejected",
+   "ts": 1798543348
   },
   "daijro__browserforge": {
    "kill_rate": 0.667,
@@ -13375,6 +13447,12 @@
    "sha": "01db2a6f3052c5248ad5a7d96030c65ee61f5edd",
    "status": "mined",
    "ts": 1792528177
+  },
+  "datajoint__datajoint-python": {
+   "error": "baseline_failed",
+   "sha": "61f95d64088fe160404b252a01d31663fddf3a67",
+   "status": "rejected",
+   "ts": 1798543348
   },
   "datalab-to__chandra": {
    "kill_rate": 0.364,
@@ -16171,6 +16249,11 @@
    "status": "rejected",
    "ts": 1793825408
   },
+  "getaero-io__gtm-eng-skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537392
+  },
   "getnikola__nikola": {
    "kill_rate": 0.352,
    "killed": 37,
@@ -17522,6 +17605,11 @@
    "status": "mined",
    "ts": 1793744216
   },
+  "hulryung__kicad-lcsc-manager": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537393
+  },
   "humanfia__qda": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -17809,6 +17897,11 @@
    "sha": "d966fd742057d422dae3ac037de3af5515410bee",
    "status": "rejected",
    "ts": 1795697589
+  },
+  "imMamdouhaboammar__chatgpt-codex-plugin-autopilot": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537381
   },
   "imagination-research__aimo2": {
    "error": "prefilter_no_pkg_or_tests",
@@ -19964,6 +20057,12 @@
    "status": "rejected",
    "ts": 1794562425
   },
+  "latrixlabs__obs-splat": {
+   "error": "baseline_failed",
+   "sha": "ff1e63dd83290873773d547b4ed0455d0c103717",
+   "status": "rejected",
+   "ts": 1798543348
+  },
   "laurencium__Causalinference": {
    "error": "baseline_failed",
    "sha": "334335bce1609c512d40e5f08e4a73d72c38ed61",
@@ -21125,6 +21224,11 @@
    "status": "rejected",
    "ts": 1794562442
   },
+  "mbzuai-oryx__LoopedWSP": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537381
+  },
   "mbzuai-oryx__MobiLlama": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -22277,6 +22381,12 @@
    "status": "mined",
    "ts": 1794567822
   },
+  "muend__geoai-skills": {
+   "error": "install_failed",
+   "sha": "b3a642db8ea0a8580ba87af8ce3d3a6c88d3c0f9",
+   "status": "rejected",
+   "ts": 1798543348
+  },
   "mukhal__ThinkPRM": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -22372,6 +22482,11 @@
    "error": "no_result",
    "status": "failed",
    "ts": 1792749939
+  },
+  "myboker__ATD": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537394
   },
   "myccarl__ai-shortVideo-pipeline": {
    "error": "prefilter_no_pkg_or_tests",
@@ -24447,6 +24562,11 @@
    "sha": "9648508bf76863f6e17d1ef5f82886a31fcb8ed7",
    "status": "mined",
    "ts": 1794223268
+  },
+  "pre-commit__pygrep-hooks": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537383
   },
   "presslabs__gitfs": {
    "error": "install_failed",
@@ -27090,6 +27210,13 @@
    "status": "mined",
    "ts": 1793790006
   },
+  "skydivelight__SkydiveLight": {
+   "kill_rate": 0.551,
+   "killed": 54,
+   "sha": "bbde0216af2f217e49856f5e058f793c2f0db7cb",
+   "status": "mined",
+   "ts": 1798543348
+  },
   "skyhehe123__ScatterFormer": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -29170,6 +29297,11 @@
    "status": "rejected",
    "ts": 1796643374
   },
+  "vaishnavucv__100-days-of-cybersecurity": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537383
+  },
   "valeoai__Halton-MaskGIT": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -29198,6 +29330,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792740899
+  },
+  "vegardinho__alfred_bluetooth_controller": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798537389
   },
   "vemel__handsdown": {
    "error": "install_failed",
