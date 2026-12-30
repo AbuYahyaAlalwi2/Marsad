@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 2,
-  "page": 2
+  "combo": 9,
+  "page": 3
  },
- "cycles": 141,
+ "cycles": 142,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -4189,6 +4189,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796643373
+  },
+  "LagouSage__NoFake": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798622750
   },
   "Lakonik__ComfyUI-piFlow": {
    "error": "prefilter_no_pkg_or_tests",
@@ -9977,6 +9982,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794683469
+  },
+  "alphadl__mesh-repair-mcp": {
+   "kill_rate": 0.551,
+   "killed": 38,
+   "sha": "e3e6472d0c3c1edde877aab12cda5f2174c17c98",
+   "status": "mined",
+   "ts": 1798628246
   },
   "alteryx__evalml": {
    "error": "prefilter_no_pkg_or_tests",
@@ -18726,6 +18738,11 @@
    "status": "mined",
    "ts": 1798233781
   },
+  "jiajinchen211320-alt__muse-hot-dance-director": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798622751
+  },
   "jianchang512__fireredasr-ui": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -22162,6 +22179,11 @@
    "status": "rejected",
    "ts": 1794603273
   },
+  "mojomast__open-higgsfield-skills": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798622750
+  },
   "mollie__mollie-api-python": {
    "kill_rate": 0.914,
    "killed": 661,
@@ -22541,6 +22563,11 @@
    "sha": "4449b26cbbbc663a95e7b104e36853d99a051087",
    "status": "rejected",
    "ts": 1796601713
+  },
+  "n4wmachine__creator-distill": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798622750
   },
   "nMaroulis__sibyl": {
    "kill_rate": 0.333,
