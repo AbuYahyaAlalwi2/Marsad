@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 9,
-  "page": 3
+  "combo": 17,
+  "page": 6
  },
- "cycles": 142,
+ "cycles": 143,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -843,6 +843,11 @@
    "sha": "0991a7a9f8cb39ad43939aa6fa8a039226a04ef1",
    "status": "mined",
    "ts": 1795612220
+  },
+  "AppleEcosystem__iPAWiND": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663826
   },
   "Ar9av__obsidian-wiki": {
    "kill_rate": 0.714,
@@ -1901,6 +1906,13 @@
    "sha": "1f4a66c064fb2087c224750507f3b65c7633deeb",
    "status": "mined",
    "ts": 1792956025
+  },
+  "DatanoiseTV__revenant": {
+   "kill_rate": 0.19,
+   "killed": 268,
+   "sha": "d3627f96ed913d1d26af803f6aca366a236a970b",
+   "status": "mined",
+   "ts": 1798669050
   },
   "Dataojitori__nocturne_memory": {
    "error": "prefilter_no_pkg_or_tests",
@@ -3471,6 +3483,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794954366
+  },
+  "InSAI-Lab__Trans4PASS": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663827
   },
   "InfRec-Cardinal__AAAWorld": {
    "error": "prefilter_no_pkg_or_tests",
@@ -6416,6 +6433,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792862919
+  },
+  "Pythonation__saql-3d-stores": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663827
   },
   "QData__TextAttack": {
    "error": "heavy_deps_rejected",
@@ -10288,6 +10310,11 @@
    "status": "rejected",
    "ts": 1798056109
   },
+  "ant-research__DT-OCR": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663820
+  },
   "antgroup__MCPScan": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -11006,6 +11033,13 @@
    "sha": "e08db258810700fb14a3cd57833c8db8cf864a46",
    "status": "rejected",
    "ts": 1793919254
+  },
+  "ayamedog__fgo-stat-exporter": {
+   "kill_rate": 0.434,
+   "killed": 216,
+   "sha": "b2c69dca9d84f62e1d9d9bd573dd31c385a0adc4",
+   "status": "mined",
+   "ts": 1798669050
   },
   "ayushh0110__ScreenMind": {
    "error": "heavy_deps_rejected",
@@ -13417,6 +13451,13 @@
    "status": "rejected",
    "ts": 1796828120
   },
+  "daskol__mpl-typst": {
+   "kill_rate": 0.006,
+   "killed": 2,
+   "sha": "6c98c276b41226c313366723fff2094e0fed57f5",
+   "status": "mined",
+   "ts": 1798669050
+  },
   "daswer123__xtts-webui": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -13835,6 +13876,13 @@
    "sha": "1ba0a5764a881b06ea73788240bc6e35b5916896",
    "status": "rejected",
    "ts": 1795867166
+  },
+  "denizd1__numethods": {
+   "kill_rate": 0.605,
+   "killed": 893,
+   "sha": "7adeebd8a7b4fa3578550f2aa8712518bacc6702",
+   "status": "mined",
+   "ts": 1798669050
   },
   "denizsafak__abogen": {
    "error": "install_failed",
@@ -17535,6 +17583,11 @@
    "status": "rejected",
    "ts": 1796467475
   },
+  "huawolf__bi-agent": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663823
+  },
   "huawolf__news-agent": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -20874,6 +20927,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793262706
+  },
+  "magrathean-uk__auditex": {
+   "error": "baseline_failed",
+   "sha": "4d34de07aea3fab956a5146d9c610c5f595d83cc",
+   "status": "rejected",
+   "ts": 1798669050
   },
   "mahaloz__decomp2dbg": {
    "error": "prefilter_no_pkg_or_tests",
@@ -29326,6 +29385,11 @@
    "status": "rejected",
    "ts": 1794646796
   },
+  "usejog__joggernaut": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663822
+  },
   "utensils__mcp-nixos": {
    "error": "baseline_failed",
    "sha": "2e88096695bef9c41c5fa9157211d52a45d9a913",
@@ -30272,6 +30336,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797705057
+  },
+  "xiaomi-research__xiaomi-gui": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798663829
   },
   "xiaotianfotos__OPC": {
    "error": "prefilter_no_pkg_or_tests",
