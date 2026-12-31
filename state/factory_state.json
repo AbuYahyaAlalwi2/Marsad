@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 17,
-  "page": 6
+  "combo": 4,
+  "page": 4
  },
- "cycles": 143,
+ "cycles": 144,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -257,6 +257,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794871484
+  },
+  "AI-Riksarkivet__htrflow": {
+   "error": "heavy_deps_rejected",
+   "sha": "863fd758cd57d722257a76d916c9ea5a87b81a19",
+   "status": "rejected",
+   "ts": 1798714962
   },
   "AI-sandbox__snputils": {
    "error": "prefilter_no_pkg_or_tests",
@@ -1937,6 +1943,13 @@
    "sha": "3eacce5ad1c8e439e7dbeab3a8d6bdb6b8aa1cab",
    "status": "rejected",
    "ts": 1793308600
+  },
+  "DeadInternetStudios__wet-pixels": {
+   "kill_rate": 0.053,
+   "killed": 8,
+   "sha": "43d41088d260bf9024a34468a14c3b249dafde9c",
+   "status": "mined",
+   "ts": 1798714962
   },
   "Decade-qiu__CookHero": {
    "error": "prefilter_no_pkg_or_tests",
@@ -23383,6 +23396,11 @@
    "status": "rejected",
    "ts": 1798064646
   },
+  "oliverguhr__transformer-time-series-prediction": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798709502
+  },
   "ollama__ollama-python": {
    "kill_rate": 0.49,
    "killed": 126,
@@ -25878,6 +25896,13 @@
    "status": "manual",
    "ts": 1792037000
   },
+  "retext-project__pymarkups": {
+   "kill_rate": 0.109,
+   "killed": 16,
+   "sha": "5efb4741a877e6aff3a19672a465637571cd9ac3",
+   "status": "mined",
+   "ts": 1798714962
+  },
   "revsys__django-friendship": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -25992,6 +26017,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793302777
+  },
+  "robbyant-research__Map2SLAM": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798709497
   },
   "robbyant-research__PlanarSplatting": {
    "error": "prefilter_no_pkg_or_tests",
@@ -27956,6 +27986,12 @@
    "status": "rejected",
    "ts": 1794740554
   },
+  "strands-agents__strands-decider": {
+   "error": "heavy_deps_rejected",
+   "sha": "c2a45f211f0671a036c44407c820a41da40b8a36",
+   "status": "rejected",
+   "ts": 1798714962
+  },
   "strands-project__mongodb_store": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -28004,6 +28040,13 @@
    "sha": "0a84c981a93c348166b5d8ad101192de36195dda",
    "status": "rejected",
    "ts": 1795782385
+  },
+  "subliminal-org__subliminal": {
+   "kill_rate": 0.682,
+   "killed": 73,
+   "sha": "9904d0894739c073baa5b8a3a4c8edf0ac56c85f",
+   "status": "mined",
+   "ts": 1798714962
   },
   "substrait-io__substrait": {
    "error": "install_failed",
@@ -28729,6 +28772,13 @@
    "sha": "3c46c2e85186b5d631edb89ad40cacfcf2230fbd",
    "status": "mined",
    "ts": 1792487956
+  },
+  "timonwong__cyksuid": {
+   "kill_rate": 1.0,
+   "killed": 7,
+   "sha": "c989cf3e4df4cbcbaac969f85424ec85d992d4de",
+   "status": "mined",
+   "ts": 1798714962
   },
   "timvink__mkdocs-git-revision-date-localized-plugin": {
    "kill_rate": 0.458,
@@ -29579,6 +29629,11 @@
    "sha": "39d31a1797bf532ce63b356bca2aa937f605a7b7",
    "status": "rejected",
    "ts": 1797590692
+  },
+  "vllm-project__vllm-neuron": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798709498
   },
   "vmdiff__vmdiff-prototype": {
    "error": "prefilter_no_pkg_or_tests",
@@ -31040,6 +31095,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793524674
+  },
+  "zgx949__ai-pojia": {
+   "error": "install_failed",
+   "sha": "339a32a3eb198a3ad146289b743f85ff4f47b8a6",
+   "status": "rejected",
+   "ts": 1798714962
   },
   "zh-plus__openlrc": {
    "kill_rate": 0.359,
