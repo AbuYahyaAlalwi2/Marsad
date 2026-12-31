@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 4,
-  "page": 4
+  "combo": 9,
+  "page": 8
  },
- "cycles": 144,
+ "cycles": 145,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -963,6 +963,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793912812
+  },
+  "AtulSharmx__Internship-Automation": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798750744
   },
   "Aurora-edu__One-Forcing": {
    "error": "prefilter_no_pkg_or_tests",
@@ -15137,6 +15142,11 @@
    "status": "rejected",
    "ts": 1797012821
   },
+  "exocognition-labs__ireland_housing_data_platform": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798750745
+  },
   "exoplanet-dev__exoplanet": {
    "kill_rate": 0.569,
    "killed": 91,
@@ -15575,6 +15585,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796315820
+  },
+  "feedhq__feedhq": {
+   "error": "install_failed",
+   "sha": "65f4f04b4e81f4911e30fa4d4014feae4e172e0d",
+   "status": "rejected",
+   "ts": 1798756445
   },
   "feicaiclub__ai-avatar-skill": {
    "error": "prefilter_no_pkg_or_tests",
@@ -20952,6 +20968,11 @@
    "status": "rejected",
    "ts": 1794163839
   },
+  "mahimairaja__tinyasr.blood": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798750746
+  },
   "mailgun__flanker": {
    "error": "baseline_failed",
    "sha": "c7f70738dbb39eda2861b03917b63ec9fa828f5d",
@@ -26309,6 +26330,11 @@
    "status": "rejected",
    "ts": 1795211409
   },
+  "s-kris__transfuse": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798750743
+  },
   "s1dashu__ip-as-logo-skill": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -28413,6 +28439,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793611980
+  },
+  "terminalworld__OpenRUA": {
+   "kill_rate": 0.67,
+   "killed": 65,
+   "sha": "37e7491226180d9c3656e9890e71fd9c01b28cf8",
+   "status": "mined",
+   "ts": 1798756445
   },
   "terrapower__armi": {
    "error": "prefilter_no_pkg_or_tests",
