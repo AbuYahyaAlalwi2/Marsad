@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 18,
-  "page": 1
+  "combo": 4,
+  "page": 9
  },
- "cycles": 146,
+ "cycles": 147,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -12345,6 +12345,13 @@
    "status": "mined",
    "ts": 1796323881
   },
+  "cgohlke__molmass": {
+   "kill_rate": 0.48,
+   "killed": 330,
+   "sha": "eec370d547e0dc1916c18dcd022cb2b77f16e2bb",
+   "status": "mined",
+   "ts": 1798840587
+  },
   "cgohlke__tifffile": {
    "kill_rate": 0.397,
    "killed": 23,
@@ -21952,6 +21959,13 @@
    "status": "rejected",
    "ts": 1792703141
   },
+  "mino-minomushi__NatuPy": {
+   "kill_rate": 0.888,
+   "killed": 468,
+   "sha": "603e17b80aab56dc32f6314c670b19e26616948c",
+   "status": "mined",
+   "ts": 1798840587
+  },
   "mir-ashiq__metaai-api": {
    "kill_rate": 0.014,
    "killed": 14,
@@ -29480,6 +29494,12 @@
    "status": "rejected",
    "ts": 1795531162
   },
+  "unitreerobotics__unitree_dex5s_vision_teleop": {
+   "error": "heavy_deps_rejected",
+   "sha": "0f03004a27989426322119fad9180624e1605288",
+   "status": "rejected",
+   "ts": 1798840587
+  },
   "unoconv__unoserver": {
    "error": "baseline_failed",
    "sha": "7bfdcee45ec65708ee1ca897c451cd3f52a61e13",
@@ -29651,6 +29671,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1797705055
+  },
+  "vikramarsid__msg_parser": {
+   "kill_rate": 0.709,
+   "killed": 521,
+   "sha": "9a22cb371b9ff96f9d0f4ac0fd0a251503323164",
+   "status": "mined",
+   "ts": 1798840587
   },
   "vincekurtz__gpc": {
    "error": "heavy_deps_rejected",
@@ -31136,6 +31163,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795484518
+  },
+  "zeeekh35k__deepseek-pojia": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798838643
   },
   "zekiriabd__SDD-Pro": {
    "error": "prefilter_no_pkg_or_tests",
