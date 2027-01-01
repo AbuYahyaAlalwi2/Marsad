@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 9,
-  "page": 8
+  "combo": 18,
+  "page": 1
  },
- "cycles": 145,
+ "cycles": 146,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -2532,6 +2532,11 @@
    "status": "rejected",
    "ts": 1794482833
   },
+  "Flowbench-Org__FlowBench": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798797114
+  },
   "FonaTech__Project_Chronos": {
    "error": "heavy_deps_rejected",
    "sha": "4f6731d74c8aaf9c2b8db9b61f5c11592acb5c1b",
@@ -3410,6 +3415,12 @@
    "sha": "8284caeac655e8c6c08354a759b97b1599d426fd",
    "status": "mined",
    "ts": 1795739674
+  },
+  "INTOSYN__aritheia": {
+   "error": "heavy_deps_rejected",
+   "sha": "afe7d8e98d3fe05d96e33fe8cb4374d59d3bddef",
+   "status": "rejected",
+   "ts": 1798802727
   },
   "IPADS-SAI__MobiAgent": {
    "error": "prefilter_no_pkg_or_tests",
@@ -7703,6 +7714,11 @@
    "status": "rejected",
    "ts": 1794482833
   },
+  "SuperQuail__NeoBot": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798797114
+  },
   "SuperVisualMimic__SuperVisualMimic": {
    "error": "heavy_deps_rejected",
    "sha": "6db2a228973fe1f2b6962bb3fbda704062ad55df",
@@ -7824,6 +7840,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1793957222
+  },
+  "TVboxorg__TVbox": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798797114
   },
   "TW-NLP__ChineseErrorCorrector": {
    "error": "prefilter_no_pkg_or_tests",
@@ -8515,6 +8536,13 @@
    "status": "rejected",
    "ts": 1793825406
   },
+  "VitaDynamics__VbotScene": {
+   "kill_rate": 0.102,
+   "killed": 81,
+   "sha": "337e9a32cc1d671284bc5f913d88767961e7c391",
+   "status": "mined",
+   "ts": 1798802727
+  },
   "VitoHowe__glm-coding": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8594,6 +8622,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1792568512
+  },
+  "Wenxuan52__Agentic-TTPO": {
+   "error": "heavy_deps_rejected",
+   "sha": "b94a0e875001fb99294aeb53126b2b58a2e3c9dd",
+   "status": "rejected",
+   "ts": 1798802727
   },
   "WenyuChiou__academic-writing-skills": {
    "error": "prefilter_no_pkg_or_tests",
@@ -12013,6 +12047,13 @@
    "status": "rejected",
    "ts": 1792779811
   },
+  "bzdvdn__reactifact": {
+   "kill_rate": 0.659,
+   "killed": 58,
+   "sha": "174124d32b54c01b3d04f104a46080cb9ae20c33",
+   "status": "mined",
+   "ts": 1798802727
+  },
   "bzsasson__screaming-frog-mcp": {
    "kill_rate": 0.375,
    "killed": 217,
@@ -12475,6 +12516,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795083820
+  },
+  "chi2liu__hybridserve": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798797116
   },
   "chibiace__ComfyUI-Chibi-Nodes": {
    "error": "prefilter_no_pkg_or_tests",
@@ -24214,6 +24260,13 @@
    "status": "rejected",
    "ts": 1792786487
   },
+  "patrick-toulme__harnessgym": {
+   "kill_rate": 0.56,
+   "killed": 149,
+   "sha": "700cd72b6b2c567b869e1d514eab20c220b505ae",
+   "status": "mined",
+   "ts": 1798802727
+  },
   "patrickfreyer__apple-mail-mcp": {
    "error": "no_package_found",
    "sha": "fc1af7077223c7aff6c7467ef90b08afc8c4681f",
@@ -24439,6 +24492,13 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796214561
+  },
+  "pic-standard__pic-standard": {
+   "kill_rate": 0.592,
+   "killed": 226,
+   "sha": "39718ec022b9d2c448127c7472f4d7603b640710",
+   "status": "mined",
+   "ts": 1798802727
   },
   "piddnad__DDColor": {
    "error": "prefilter_no_pkg_or_tests",
@@ -30567,6 +30627,11 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1796828114
+  },
+  "xxheyu__code-driven-h3": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798797115
   },
   "xy-gao__vggt-blender": {
    "error": "prefilter_no_pkg_or_tests",
