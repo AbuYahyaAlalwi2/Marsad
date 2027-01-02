@@ -1,9 +1,9 @@
 {
  "cursor": {
-  "combo": 4,
-  "page": 9
+  "combo": 10,
+  "page": 3
  },
- "cycles": 147,
+ "cycles": 148,
  "done": {
   "01studio-lab__pyClock": {
    "error": "prefilter_no_pkg_or_tests",
@@ -7568,6 +7568,11 @@
    "status": "rejected",
    "ts": 1794310534
   },
+  "Somiona__OpenVibeModel": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798881285
+  },
   "SonyResearch__raw_image_denoising": {
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
@@ -8045,6 +8050,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1794996766
+  },
+  "TianyuCodings__NanoSkydive": {
+   "error": "install_failed",
+   "sha": "2b945f06a3acd4b567d4beb5f7590cbd526807ac",
+   "status": "rejected",
+   "ts": 1798887900
   },
   "TickDB__tickdb-unified-realtime-marketdata-api": {
    "error": "prefilter_no_pkg_or_tests",
@@ -10521,6 +10532,12 @@
    "error": "prefilter_no_pkg_or_tests",
    "status": "rejected",
    "ts": 1795988782
+  },
+  "archie-judd__agent-sandbox.nix": {
+   "error": "baseline_failed",
+   "sha": "86eba5c01283cbc68a27e4d5ae9939af5ae532da",
+   "status": "rejected",
+   "ts": 1798887900
   },
   "arcprize__ARC-AGI": {
    "kill_rate": 0.445,
@@ -14969,6 +14986,13 @@
    "status": "rejected",
    "ts": 1792654644
   },
+  "enuno__unifi-mcp-server": {
+   "kill_rate": 0.735,
+   "killed": 25,
+   "sha": "f89e0b4da67cfed813212f3da0bdc9fc7e0d56d3",
+   "status": "mined",
+   "ts": 1798887900
+  },
   "ep1cman__unifi-protect-backup": {
    "kill_rate": 0.173,
    "killed": 74,
@@ -17742,6 +17766,12 @@
    "sha": "59714b1bf25541dbeb6f5a721ed15f6d0768e786",
    "status": "rejected",
    "ts": 1792749939
+  },
+  "huggingface__simulate": {
+   "error": "install_failed",
+   "sha": "79e360434804de4cd66af38b235cfcc8c3500dc3",
+   "status": "rejected",
+   "ts": 1798887900
   },
   "huggingface__skills": {
    "error": "prefilter_no_pkg_or_tests",
@@ -21122,6 +21152,11 @@
    "status": "rejected",
    "ts": 1797754627
   },
+  "maobao-ai__banana3-3d-poster": {
+   "error": "prefilter_no_pkg_or_tests",
+   "status": "rejected",
+   "ts": 1798881287
+  },
   "mapbox__make-surface": {
    "error": "baseline_failed",
    "sha": "a840e0c9530a9632e1c02637ba90299358698cd7",
@@ -21294,6 +21329,13 @@
    "sha": "78383af1dbe0a180c762fed93acd25baf85d5091",
    "status": "rejected",
    "ts": 1797590692
+  },
+  "martinopiaggi__summarize": {
+   "kill_rate": 0.509,
+   "killed": 226,
+   "sha": "b5b5ce32b4167320ee3986a9ac8e199e215e90d3",
+   "status": "mined",
+   "ts": 1798887900
   },
   "mashijie1028__GenHancer": {
    "error": "prefilter_no_pkg_or_tests",
